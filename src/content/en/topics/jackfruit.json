@@ -1,0 +1,196 @@
+{
+  "id": "jackfruit",
+  "order": 9,
+  "stratum": "canopy",
+  "short": "Jackfruit",
+  "title": "A fruit built to fall",
+  "hook": "The largest fruit that grows on any tree can drop from a height and still protect what is inside.",
+  "principle": "Impact resistance by progressive collapse",
+  "subject": {
+    "name": "Jackfruit",
+    "scientific": "Artocarpus heterophyllus",
+    "kannada": "Halasu"
+  },
+  "spot": {
+    "lookFor": "Huge green fruits covered in blunt spikes, hanging straight from the trunk and the thickest branches.",
+    "where": "Jackfruit trees grow in several parts of the park. Look on the trunk itself, not among the leaves.",
+    "when": "Fruits hang on the trees through summer and into the rains.",
+    "tips": [
+      "Look at how the spikes are arranged: tightly packed cones covering the whole surface.",
+      "A single fruit can weigh as much as 35 kilograms."
+    ],
+    "care": "Do not stand directly under heavy fruit, and do not pick fruit or knock it down."
+  },
+  "wonder": {
+    "question": "Two boxes each hold a tomato, packed with the same straws, card and paper cones. In box A they are arranged in neat layers. In box B they are stuffed in at random. Both are dropped from 1 metre. Which tomato is better protected?",
+    "choices": [
+      {
+        "id": "same",
+        "text": "Neither: the amount of packing is the same"
+      },
+      {
+        "id": "a",
+        "text": "Box A, the layered one"
+      },
+      {
+        "id": "b",
+        "text": "Box B, the random one"
+      }
+    ],
+    "answer": "a",
+    "after": "Run the drop test in Play. Try both boxes from the same height, then find each one's limit."
+  },
+  "play": {
+    "sim": "jackfruit",
+    "intro": "Drop a boxed tomato and watch the force it feels. Change the packing and the height. The line across the graph is where the tomato bruises."
+  },
+  "tryIt": [
+    {
+      "id": "drop",
+      "title": "The tomato drop",
+      "minutes": 20,
+      "materials": [
+        "2 ripe tomatoes",
+        "2 small identical cardboard boxes",
+        "Drinking straws",
+        "Thick card strips or an old notebook cover, for the middle layer",
+        "Paper cones made from chart paper, for the thorns",
+        "Sticky tape and scissors",
+        "Newspaper or old cloth for the floor",
+        "A measuring tape"
+      ],
+      "steps": [
+        "Box A: put a tomato in the centre. Surround it with upright straws. Place the card strips over the straws. Fix the paper cones on the outside, points outward.",
+        "Box B: use the same number of straws, strips and cones, but pack them around the tomato at random, with no layers and no outward-pointing cones.",
+        "Spread newspaper on the floor. Drop both boxes from the same height: 1 metre.",
+        "Open the boxes and compare the tomatoes.",
+        "If you can, repeat with fresh tomatoes and study the packing. Which part collapsed first? Which went next?",
+        "For a version with no mess, press down slowly on each box with a thick book and watch the order in which the layers give way."
+      ],
+      "notice": "Same materials, same drop. Only the arrangement is different.",
+      "safety": [
+        "Do this outdoors or on a covered floor, and ask an adult to help with the scissors."
+      ]
+    }
+  ],
+  "why": {
+    "short": [
+      "A jackfruit can weigh as much as 35 kilograms, and some hang many metres above the ground. When one falls, it hits hard.",
+      "Its skin is built in layers: cone-shaped thorns on the outside, a layer of hollow tubes, and a softer layer within. On impact the layers do not all give way together. They collapse one after another.",
+      "Each collapsing layer uses up some of the energy of the fall, so less of it reaches the middle. How the material is arranged matters as much as how much there is."
+    ],
+    "deep": [
+      "The jackfruit's protection is a multi-layered structure: a spiky outermost layer, a layer of hollow tubes, and a soft layer. Together they absorb a large amount of energy on impact. Box A in the experiment is built on this principle.",
+      "The failure is progressive. Under compression the layers fail in turn, not all at once, which is the best way to protect a whole object.",
+      "The spikes do more than cushion. They divert damage sideways: cracks are directed down between the spines. Their cellular structure lets them be compressed a long way without failing, and because each spine is a cone, the area carrying the load grows as it is crushed.",
+      "The idea carries over to artificial structures. 3D-printed designs based on the jackfruit performed much better than plain prints of the same mass (Lazarus et al., 2023). Good design of a material, not simply a lot of material in one place, does the protecting."
+    ],
+    "terms": [
+      {
+        "term": "Impact",
+        "meaning": "A large force acting for a very short time, as when something hits the ground."
+      },
+      {
+        "term": "Energy absorption",
+        "meaning": "Using up the energy of motion by crushing or bending material."
+      },
+      {
+        "term": "Progressive collapse",
+        "meaning": "Layers failing one after another, so the force never spikes."
+      },
+      {
+        "term": "Compression",
+        "meaning": "Squeezing something shorter."
+      },
+      {
+        "term": "Biomimicry",
+        "meaning": "Designing things by copying how living things solve a problem."
+      }
+    ]
+  },
+  "connect": {
+    "lead": "Anything that must survive a crash borrows this idea: give way in stages.",
+    "examples": [
+      {
+        "name": "Helmets",
+        "text": "The foam liner of a helmet crushes on impact so that your skull does not have to absorb the blow."
+      },
+      {
+        "name": "Crumple zones",
+        "text": "The front of a car is designed to fold in a planned order, spending crash energy before it reaches the passengers."
+      },
+      {
+        "name": "Printed absorbers",
+        "text": "3D-printed structures modelled on the jackfruit outperform plain blocks of the same mass (Lazarus et al., 2023)."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "progressive",
+      "question": "What does progressive collapse mean?",
+      "choices": [
+        {
+          "id": "all",
+          "text": "Everything breaks at the same moment"
+        },
+        {
+          "id": "turn",
+          "text": "Layers give way one after another, each absorbing some energy"
+        },
+        {
+          "id": "bounce",
+          "text": "The fruit bounces"
+        }
+      ],
+      "answer": "turn",
+      "why": "Failing in stages keeps the force on the centre low."
+    },
+    {
+      "id": "boxes",
+      "question": "Box A and box B used the same materials. Why did A protect better?",
+      "choices": [
+        {
+          "id": "heavier",
+          "text": "It was heavier"
+        },
+        {
+          "id": "layers",
+          "text": "Its materials were arranged in layers"
+        },
+        {
+          "id": "tomato",
+          "text": "Its tomato was harder"
+        }
+      ],
+      "answer": "layers",
+      "why": "Arrangement let each layer do its share of the work."
+    },
+    {
+      "id": "cone",
+      "question": "As a cone-shaped spine is crushed, the area carrying the load",
+      "choices": [
+        {
+          "id": "grows",
+          "text": "gets larger, so resistance builds up gradually"
+        },
+        {
+          "id": "shrinks",
+          "text": "gets smaller"
+        },
+        {
+          "id": "same",
+          "text": "stays the same"
+        }
+      ],
+      "answer": "grows",
+      "why": "A cone starts at a point and widens, so the push back rises smoothly."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Lazarus, B. S., Leung, V., Luu, R. K., Wong, M. T., Ruiz-Pérez, S., Barbosa, W. T., Bezerra, W. B. A., Barbosa, J. D., & Meyers, M. A. (2023). Jackfruit: composition, structure, and progressive collapsibility in the largest fruit on the Earth for impact resistance. Acta Biomaterialia, 166, 430–446.",
+      "url": "https://doi.org/10.1016/j.actbio.2023.04.040"
+    }
+  ]
+}

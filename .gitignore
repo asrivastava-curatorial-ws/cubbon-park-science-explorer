@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dist-native/
+*.tsbuildinfo
+
+# tests
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# native build output (android/ and ios/ carry their own .gitignore as well)
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+ios/DerivedData/
+build/
+
+# signing keys must never be committed
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# downloaded map data and merged study exports
+overpass.json
+merged-summary.csv
+merged-events.csv
+cubbon-science-*.zip
+
+# local
+.env
+.env.*
+*.log
+.DS_Store
+.idea/
+.vscode/

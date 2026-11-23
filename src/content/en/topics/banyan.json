@@ -1,0 +1,195 @@
+{
+  "id": "banyan",
+  "order": 5,
+  "stratum": "trunk",
+  "short": "Banyan",
+  "title": "Water that climbs a tree",
+  "hook": "A banyan lifts water to its highest leaf with no pump and no moving parts.",
+  "principle": "Capillary action, cohesion and transpiration",
+  "subject": {
+    "name": "Banyan",
+    "scientific": "Ficus benghalensis",
+    "kannada": "Aalada mara"
+  },
+  "picture": {
+    "src": "banyan.jpg",
+    "alt": "The thick trunk and wide, spreading branches of a large banyan tree",
+    "credit": "From the source research, Cubbon Park",
+    "focus": "40% 40%"
+  },
+  "spot": {
+    "lookFor": "A huge, spreading tree with rope-like roots hanging from its branches. Where the roots reach the ground they thicken into extra trunks.",
+    "where": "Large banyans stand in several parts of the park. The walk stops at one to talk about how trees drink.",
+    "when": "Any time of day.",
+    "tips": [
+      "Look up and guess the height of the top leaves. Every one of them is supplied with water from the roots.",
+      "Check the bark while you are here. The walk has spotted the Mysore day gecko at this stop."
+    ],
+    "care": "Do not pull or swing on the hanging roots. They are the tree's future trunks."
+  },
+  "wonder": {
+    "question": "The top leaves of a banyan can be 20 metres above the ground. What gets the water up there?",
+    "choices": [
+      {
+        "id": "pump",
+        "text": "The roots pump it up, like a heart"
+      },
+      {
+        "id": "pull",
+        "text": "The leaves pull it up as water evaporates from them"
+      },
+      {
+        "id": "rain",
+        "text": "Rain soaks in from the top"
+      }
+    ],
+    "answer": "pull",
+    "after": "In Play, see how far a thin tube can lift water by itself. Then compare that with the tree and switch on the sun."
+  },
+  "play": {
+    "sim": "xylem",
+    "intro": "Water climbs narrow tubes with no help. Make the tube thinner and watch how high it goes. Then compare that with the height of the tree, and let the leaves get to work."
+  },
+  "tryIt": [
+    {
+      "id": "ink",
+      "title": "Black ink climbs paper",
+      "minutes": 10,
+      "materials": [
+        "Filter paper (a coffee filter works)",
+        "A black sketch pen. Use a water-based one; permanent markers will not run",
+        "A glass or beaker",
+        "Water"
+      ],
+      "steps": [
+        "Cut the filter paper into a circle.",
+        "Make a thick mark with the black sketch pen at the centre of the circle.",
+        "Fold the paper into a cone, so the marked centre becomes the tip.",
+        "Before you dip, decide: what colour will climb the paper?",
+        "Stand the cone in the glass with just its tip touching the water.",
+        "Watch the water climb through the paper for a few minutes.",
+        "Take the paper out, open it and look at the colours."
+      ],
+      "notice": "Water climbs against gravity through the paper's tiny gaps and carries the ink with it. Black ink turns out to be several colours travelling at different speeds."
+    }
+  ],
+  "why": {
+    "short": [
+      "Water molecules cling to each other (cohesion) and to many surfaces (adhesion). Inside a narrow gap, those two pulls drag water upward. This is capillary action, and it is what lifted water through your filter paper.",
+      "A tree trunk is full of extremely thin tubes called xylem vessels, running from root to leaf. Water clings to their walls and to itself, forming unbroken threads.",
+      "The real lift comes from the top. Leaves lose water vapour to the air all day. Each molecule that leaves pulls the next one up behind it, like links in a chain. This loss of water from leaves is called transpiration."
+    ],
+    "deep": [
+      "When the folded filter paper touches water, the water rises slowly through the tiny openings in the paper. Cohesion and adhesion work together to move it, and on the way the water separates the different colours that make up black sketch-pen ink.",
+      "Trees go through a similar process. Water absorbed by the roots ascends through the xylem vessels to reach the leaves and every other part of the plant.",
+      "Capillary action alone cannot explain a tall tree. The narrower the tube, the higher water rises, but in tubes as wide as the vessels in wood the rise is a metre or so at most.",
+      "The rest is done by transpiration. As water vapour leaves the leaves, cohesion between water molecules and their attraction to the vessel walls let that loss pull the whole column upward, against gravity. The continuous flow of water from roots to leaves is called the transpiration stream."
+    ],
+    "terms": [
+      {
+        "term": "Cohesion",
+        "meaning": "Water molecules clinging to each other."
+      },
+      {
+        "term": "Adhesion",
+        "meaning": "Water molecules clinging to another surface."
+      },
+      {
+        "term": "Capillary action",
+        "meaning": "Liquid rising in a narrow space because of cohesion and adhesion."
+      },
+      {
+        "term": "Xylem",
+        "meaning": "The thin tubes that carry water up through a plant."
+      },
+      {
+        "term": "Transpiration",
+        "meaning": "Loss of water vapour from leaves."
+      },
+      {
+        "term": "Chromatography",
+        "meaning": "Separating a mixture by letting a liquid carry its parts through paper at different speeds."
+      }
+    ]
+  },
+  "connect": {
+    "lead": "Moving liquid through fine channels without a pump is useful far beyond trees.",
+    "examples": [
+      {
+        "name": "Wicks and towels",
+        "text": "A lamp wick, a paper towel and sportswear that pulls sweat off your skin all work by capillary action."
+      },
+      {
+        "name": "Test strips",
+        "text": "Rapid medical test strips draw the sample along paper by capillary action, the same way your filter paper drew water."
+      },
+      {
+        "name": "Chromatography",
+        "text": "Chemists separate and identify mixtures, from food dyes to medicines, with the method you used on the ink."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "capillary",
+      "question": "What is capillary action?",
+      "choices": [
+        {
+          "id": "cling",
+          "text": "Water rising in narrow spaces because it clings to surfaces and to itself"
+        },
+        {
+          "id": "pump",
+          "text": "Water being pushed up by muscles in the roots"
+        },
+        {
+          "id": "boil",
+          "text": "Water boiling in the sun"
+        }
+      ],
+      "answer": "cling",
+      "why": "Adhesion pulls water up the walls and cohesion brings the rest along."
+    },
+    {
+      "id": "top",
+      "question": "What mainly pulls water to the top of a tall tree?",
+      "choices": [
+        {
+          "id": "cap",
+          "text": "Capillary action alone"
+        },
+        {
+          "id": "leaf",
+          "text": "Evaporation from the leaves, pulling on the water column"
+        },
+        {
+          "id": "soil",
+          "text": "Air pressure from the soil"
+        }
+      ],
+      "answer": "leaf",
+      "why": "Capillary rise in wood is under a metre. Transpiration does the rest."
+    },
+    {
+      "id": "ink",
+      "question": "The black ink separated into several colours because",
+      "choices": [
+        {
+          "id": "water",
+          "text": "the water changed its colour"
+        },
+        {
+          "id": "mix",
+          "text": "the ink is a mixture, and its dyes travel through paper at different speeds"
+        },
+        {
+          "id": "paper",
+          "text": "the paper was already dyed"
+        }
+      ],
+      "answer": "mix",
+      "why": "Each dye clings to the paper differently, so they spread out."
+    }
+  ],
+  "sources": []
+}

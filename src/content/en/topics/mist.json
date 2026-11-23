@@ -1,0 +1,134 @@
+{
+  "id": "mist",
+  "order": 10,
+  "stratum": "sky",
+  "short": "Morning rays",
+  "title": "Seeing a beam of light",
+  "hook": "On misty mornings, sunlight draws visible shafts between the trees.",
+  "principle": "The Tyndall effect: scattering of light",
+  "subject": { "name": "Morning mist" },
+  "picture": {
+    "src": "rays.jpg",
+    "alt": "Sun rays fanning out through the tree canopy above a park road on a misty morning",
+    "credit": "From the source research, Cubbon Park",
+    "focus": "55% 35%"
+  },
+  "spot": {
+    "lookFor": "Bright shafts of light slanting down through the canopy, as if the sunlight had become solid.",
+    "where": "Tree-lined avenues, looking towards the sun with the trees in between.",
+    "when": "Early morning, soon after sunrise, while mist still hangs in the air. The shafts fade as the day warms.",
+    "tips": [
+      "Take a few steps sideways. Beams are easiest to see when you look across them, not along them.",
+      "Come back an hour later and compare."
+    ],
+    "care": "Never look straight at the sun."
+  },
+  "wonder": {
+    "question": "In a dark room you shine a laser pointer through a glass of clear, salty water. What do you see inside the water?",
+    "choices": [
+      { "id": "line", "text": "A bright line of light" },
+      { "id": "nothing", "text": "Nothing: the beam is invisible in the water" },
+      { "id": "glow", "text": "The whole glass glows" }
+    ],
+    "answer": "nothing",
+    "after": "Try it in Play. Then add one thing to the water and watch the beam appear."
+  },
+  "play": {
+    "sim": "tyndall",
+    "intro": "Shine a laser through a beaker of water. Dissolve salt in it, then add soap one drop at a time. Watch the beam inside the water, and the spot it makes on the far side."
+  },
+  "tryIt": [
+    {
+      "id": "beam",
+      "title": "Make a beam visible",
+      "minutes": 10,
+      "materials": [
+        "2 glass beakers or clear glasses",
+        "A low-power laser pointer",
+        "Table salt",
+        "Liquid soap",
+        "Water",
+        "A dark room"
+      ],
+      "steps": [
+        "Pour water into both beakers. Add some salt to each and stir until it has dissolved completely.",
+        "In a dark room, shine the laser through one beaker from the side.",
+        "Look for the beam inside the water. The salt has dissolved completely, so there is nothing to see.",
+        "Add a dash of liquid soap to that beaker and mix.",
+        "Shine the laser through it again, then through the plain salt water, and compare."
+      ],
+      "notice": "The soapy liquid still looks transparent, yet now the path of the light is visible.",
+      "safety": ["Never point a laser at eyes, people, animals or aircraft. Use only a low-power pointer, with an adult."]
+    }
+  ],
+  "why": {
+    "short": [
+      "You never see a beam of light itself. You only see light that reaches your eyes. For a beam crossing in front of you to show up, something in its path has to bounce a little of the light sideways towards you.",
+      "Dissolved salt breaks into particles far too small to do this, so the beam stays invisible. Soap forms much bigger clusters that hang in the water. They are still too small to see, but big enough to scatter light, and the beam appears.",
+      "Morning mist is the same thing in air: tiny water droplets floating between the trees. Sunlight scatters off them and you see shafts of light. As the air warms, the droplets evaporate into vapour you cannot see, and the shafts vanish."
+    ],
+    "deep": [
+      "Scattering of light by small particles spread through another substance is called the Tyndall effect. A mixture that shows it is a colloid.",
+      "In a true solution such as salt in water, the particles are completely dissolved and are around 1 nanometre in size: too small to produce scattering. In a colloid such as soap in water, the particles are not completely dissolved but dispersed throughout the liquid, and measure roughly 5 to 200 nanometres. That is big enough to scatter light while the liquid still looks transparent (Monzel & NanoBioNet).",
+      "In the park, the tiny droplets of mist play the part of the colloid particles. Sunlight passing through them is scattered, which makes the mist, and the path of the light, visible to your eyes.",
+      "As the sun rises and the surroundings warm, the droplets slowly evaporate and turn into water vapour, which we cannot see. That is why the mist gradually disappears as the morning goes on."
+    ],
+    "terms": [
+      { "term": "Scattering", "meaning": "Light being bounced off in many directions by particles in its path." },
+      { "term": "Tyndall effect", "meaning": "A beam of light becoming visible because small particles scatter it." },
+      { "term": "Solution", "meaning": "A mixture in which one substance has dissolved completely into another." },
+      { "term": "Colloid", "meaning": "A mixture of particles too small to see but big enough to scatter light, spread through a liquid or gas." },
+      { "term": "Evaporation", "meaning": "Liquid turning into vapour." },
+      { "term": "Nanometre", "meaning": "A millionth of a millimetre." }
+    ]
+  },
+  "connect": {
+    "lead": "Scattered light is a measuring tool.",
+    "examples": [
+      { "name": "Smoke alarms", "text": "Many alarms shine a small light across a chamber. Smoke particles scatter it onto a sensor and the alarm sounds." },
+      { "name": "Clean water, clean air", "text": "Instruments judge how cloudy water is, or how dusty air is, by how much light the particles scatter." },
+      { "name": "Stage lasers", "text": "Laser shows are visible only because haze is pumped into the air to scatter the beams." }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "rays",
+      "question": "Why can you see sun rays in morning mist?",
+      "choices": [
+        { "id": "bright", "text": "The sun is brighter in the morning" },
+        { "id": "scatter", "text": "Tiny water droplets scatter the light towards your eyes" },
+        { "id": "cold", "text": "Cold air glows" }
+      ],
+      "answer": "scatter",
+      "why": "Without something to scatter it, light crossing your view is invisible."
+    },
+    {
+      "id": "salt",
+      "question": "A laser beam is invisible in salt water because",
+      "choices": [
+        { "id": "absorb", "text": "salt absorbs all the light" },
+        { "id": "small", "text": "dissolved salt particles are too small to scatter the light" },
+        { "id": "thick", "text": "water is too thick for light" }
+      ],
+      "answer": "small",
+      "why": "Particles around a nanometre across scatter almost nothing."
+    },
+    {
+      "id": "colloid",
+      "question": "Which of these is a colloid?",
+      "choices": [
+        { "id": "saltwater", "text": "Salt dissolved in water" },
+        { "id": "soap", "text": "Soap mixed into water" },
+        { "id": "pure", "text": "Pure water" }
+      ],
+      "answer": "soap",
+      "why": "Soap disperses as clusters big enough to scatter light."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Monzel, M., & NanoBioNet e. V. (n.d.). NanoSchoolBox: Experiments in Nanotechnology.",
+      "url": "https://www.nisenet.org/sites/default/files/catalog/uploads/NSB%20broschuere%20en%20web.pdf"
+    }
+  ]
+}

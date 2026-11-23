@@ -1,0 +1,200 @@
+{
+  "id": "honeycomb",
+  "order": 7,
+  "stratum": "canopy",
+  "short": "Honeycomb",
+  "title": "Why bees build hexagons",
+  "hook": "Six-sided cells hold the most honey for the least wax. The proof was published only in 2001.",
+  "principle": "Optimal structures: the honeycomb conjecture",
+  "subject": {
+    "name": "Honey bee comb"
+  },
+  "picture": {
+    "src": "honeycomb.jpg",
+    "alt": "A piece of natural honeycomb held in a hand, showing rows of six-sided wax cells",
+    "credit": "Comb sample collected by The Naturalist School",
+    "focus": "55% 50%"
+  },
+  "spot": {
+    "lookFor": "A dark, hanging curtain of bees under a high branch or ledge: that is a comb of rock bees. Empty comb shows pale rows of perfect six-sided cells.",
+    "where": "High in tall trees and under ledges. Look up; combs are usually well out of reach.",
+    "when": "Any time of day.",
+    "tips": [
+      "Your phone's zoom helps.",
+      "On the walk, naturalists carry a piece of old, empty comb so you can see the cells up close."
+    ],
+    "care": "Stay well back and never throw anything at a comb. Rock bees defend their nest."
+  },
+  "wonder": {
+    "question": "Bees want to store honey using as little wax as possible. Which cell shape needs the least wax to hold the same amount?",
+    "choices": [
+      {
+        "id": "tri",
+        "text": "Triangles"
+      },
+      {
+        "id": "sq",
+        "text": "Squares"
+      },
+      {
+        "id": "hex",
+        "text": "Hexagons"
+      },
+      {
+        "id": "circ",
+        "text": "Circles"
+      }
+    ],
+    "answer": "hex",
+    "after": "In Play you get a fixed amount of wax. Build with each shape and count how much honey you can store."
+  },
+  "play": {
+    "sim": "comb",
+    "intro": "Every cell here holds the same amount of honey. Choose a shape, set how much wax you have, and see how many cells you can build."
+  },
+  "tryIt": [
+    {
+      "id": "coins",
+      "title": "Coins on a table",
+      "minutes": 3,
+      "materials": [
+        "Seven or more identical coins"
+      ],
+      "steps": [
+        "Put one coin flat on a table.",
+        "Pack other coins around it so that each one touches the centre coin.",
+        "Count how many fit exactly.",
+        "Keep adding rings of coins and look at the pattern their centres make."
+      ],
+      "notice": "Exactly six coins fit around one. Circles pushed together fall into a six-sided pattern by themselves, and the gaps between them are wasted space. Flatten the circles to fill the gaps and you get hexagons."
+    }
+  ],
+  "why": {
+    "short": [
+      "Wax is costly for bees to make, so a comb should hold as much honey as possible with as little wall as possible.",
+      "Only three regular shapes fit together with no gaps: triangles, squares and hexagons. Circles leave gaps. Of the three, hexagons need the least wall for the same space.",
+      "A six-sided comb is also stiff and strong for its weight, which is why engineers copy it."
+    ],
+    "deep": [
+      "Mathematicians put the question simply: if a flat surface is divided into cells of equal area, which pattern has the shortest total length of wall? Thomas Hales proved that no pattern beats the regular hexagonal honeycomb (Hales, 2001). Squares and triangles need more wall; circles leave gaps.",
+      "A honeycomb's stiffness depends on the direction of the load. Squeezed in the plane of its cells, the slanted walls bend, and under more load they buckle or yield. Loaded along the length of the cells, the walls are compressed along their own axis, not bent, and the comb is much stronger (Gibson & Ashby, 1997).",
+      "Bond a honeycomb between two thin, stiff sheets and you have a sandwich panel. The stiff sheets sit far from the centre line, so the panel resists bending very well for very little mass (Tang et al., 2026).",
+      "Honeycomb blocks with many parallel channels have a huge surface area and a lot of open space, so gas flows through them with little pressure loss even at high flow rates (Moreno-Castilla & Pérez-Cadenas, 2010)."
+    ],
+    "terms": [
+      {
+        "term": "Tiling",
+        "meaning": "Covering a flat surface with shapes that leave no gaps."
+      },
+      {
+        "term": "Honeycomb conjecture",
+        "meaning": "The claim, now proved, that hexagons divide a surface into equal areas with the least total wall."
+      },
+      {
+        "term": "Buckling",
+        "meaning": "A thin wall suddenly bowing sideways when squeezed along its length."
+      },
+      {
+        "term": "Sandwich panel",
+        "meaning": "A light core, often honeycomb, bonded between two thin stiff sheets."
+      }
+    ]
+  },
+  "connect": {
+    "lead": "Wherever something must be light and stiff at once, look for hexagons.",
+    "examples": [
+      {
+        "name": "Aircraft and satellites",
+        "text": "Floors, wing skins and satellite bodies use honeycomb cores between thin sheets for stiffness without weight."
+      },
+      {
+        "name": "Doors and packaging",
+        "text": "Paper honeycomb fills hollow doors and protects fragile goods in transit."
+      },
+      {
+        "name": "Clean exhaust",
+        "text": "The block inside a car's catalytic converter is called a honeycomb: thousands of fine parallel channels, giving a lot of surface and very little resistance to flow. Its channels are usually square, but the name stuck."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "tile",
+      "question": "Which regular shapes can cover a flat surface with no gaps?",
+      "choices": [
+        {
+          "id": "three",
+          "text": "Triangles, squares and hexagons"
+        },
+        {
+          "id": "circles",
+          "text": "Circles and pentagons"
+        },
+        {
+          "id": "any",
+          "text": "Any shape at all"
+        }
+      ],
+      "answer": "three",
+      "why": "Only these three regular shapes fit edge to edge around a point."
+    },
+    {
+      "id": "best",
+      "question": "Why are hexagons the best choice for a comb?",
+      "choices": [
+        {
+          "id": "easy",
+          "text": "They are the easiest shape to make"
+        },
+        {
+          "id": "least",
+          "text": "They enclose the most space for the least wall"
+        },
+        {
+          "id": "legs",
+          "text": "Bees have six legs"
+        }
+      ],
+      "answer": "least",
+      "why": "For the same area, a hexagonal grid has the shortest total wall."
+    },
+    {
+      "id": "panel",
+      "question": "A sandwich panel is stiff and light because",
+      "choices": [
+        {
+          "id": "apart",
+          "text": "its honeycomb core holds two thin sheets far apart"
+        },
+        {
+          "id": "honey",
+          "text": "it is filled with honey"
+        },
+        {
+          "id": "solid",
+          "text": "it is solid metal all the way through"
+        }
+      ],
+      "answer": "apart",
+      "why": "Material far from the centre line resists bending best."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Hales, T. C. (2001). The honeycomb conjecture. Discrete & Computational Geometry, 25(1), 1–22.",
+      "url": "https://doi.org/10.1007/s004540010071"
+    },
+    {
+      "cite": "Gibson, L. J., & Ashby, M. F. (1997). Cellular solids: structure and properties. Cambridge University Press.",
+      "url": "https://doi.org/10.1017/cbo9781139878326"
+    },
+    {
+      "cite": "Tang, Y., Song, Y., Liu, Q., Wang, J., Zhong, Y., & Chen, X. (2026). Lightweight and high-strength sandwich panels: materials, core architectures, manufacturing, mechanical performance, multifunctionality and future perspectives. Materials, 19(17), 3659.",
+      "url": "https://doi.org/10.3390/ma19173659"
+    },
+    {
+      "cite": "Moreno-Castilla, C., & Pérez-Cadenas, A. F. (2010). Carbon-based honeycomb monoliths for environmental gas-phase applications. Materials, 3(2), 1203–1227.",
+      "url": "https://doi.org/10.3390/ma3021203"
+    }
+  ]
+}

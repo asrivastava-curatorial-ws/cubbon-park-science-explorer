@@ -1,0 +1,199 @@
+{
+  "id": "kite",
+  "order": 2,
+  "stratum": "sky",
+  "short": "Soaring kites",
+  "title": "Flying without flapping",
+  "hook": "A kite can circle upward for minutes without a single wingbeat.",
+  "principle": "Lift, thermals and Bernoulli's principle",
+  "subject": {
+    "name": "Black kite",
+    "scientific": "Milvus migrans"
+  },
+  "spot": {
+    "lookFor": "A large brown bird with a forked tail, wings held out flat, turning slow circles and rising without flapping.",
+    "where": "Look up from any open lawn or wide path. Open, sunlit ground is where rising air begins.",
+    "when": "From mid-morning on sunny days, once the ground has warmed. Early in the morning you will mostly see flapping and gliding.",
+    "tips": [
+      "Count the seconds between wingbeats. A soaring bird can go a minute or more.",
+      "Notice three styles: flapping, gliding steadily downward, and circling upward with still wings."
+    ],
+    "care": "Never look towards the sun while you follow a bird."
+  },
+  "wonder": {
+    "question": "A kite is circling higher and higher without flapping. What is lifting it?",
+    "choices": [
+      {
+        "id": "thermal",
+        "text": "Rising warm air"
+      },
+      {
+        "id": "tailwind",
+        "text": "Wind pushing it from behind"
+      },
+      {
+        "id": "hidden",
+        "text": "Tiny wingbeats too fast to see"
+      }
+    ],
+    "answer": "thermal",
+    "after": "In Play you are the kite. See what happens when you circle in different places, and what changes when the sun is weak."
+  },
+  "play": {
+    "sim": "kite",
+    "intro": "Glide across the park. Sun-warmed ground sends up columns of warm air. Hold Circle inside one to climb. Flapping works too, but it drains your energy."
+  },
+  "tryIt": [
+    {
+      "id": "sheets",
+      "title": "Blow between two sheets",
+      "minutes": 2,
+      "materials": [
+        "Two sheets of light paper",
+        "A drinking straw (optional)"
+      ],
+      "steps": [
+        "Hold the two sheets upright and parallel, 5 to 10 centimetres apart.",
+        "Before you blow, decide: will the sheets move apart or come together?",
+        "Blow a steady, strong stream of air straight into the gap between them. Use the straw to aim if you like."
+      ],
+      "notice": "Watch which way the sheets move, and what they do when you stop."
+    },
+    {
+      "id": "track",
+      "title": "Track a kite",
+      "minutes": 5,
+      "materials": [
+        "A clear view of the sky"
+      ],
+      "steps": [
+        "Find a kite or an eagle and follow it for two minutes.",
+        "Note when it flaps, when it glides steadily downward, and when it rises in circles with its wings still."
+      ],
+      "notice": "Where does the circling happen, and how long does one climb last?",
+      "safety": [
+        "Do not look towards the sun."
+      ]
+    }
+  ],
+  "why": {
+    "short": [
+      "Birds fly in three ways: flapping, gliding and soaring. Flapping takes muscle. Soaring is nearly free.",
+      "Sunlight heats the ground, the ground heats the air above it, and the warm air rises in an invisible column called a thermal. A kite spreads its wings and circles inside the column. When the air rises faster than the bird sinks, the bird goes up.",
+      "The wing itself makes lift. Air moves faster over its curved top than underneath. Faster air has lower pressure, so the higher pressure below pushes the wing up. Your two sheets of paper show the same thing: fast air between them lowers the pressure, and the still air outside pushes them together."
+    ],
+    "deep": [
+      "Thermals are local columns of warm air, formed when sunlight heats the ground. They rise into the cooler air above at roughly 1 to 10 metres per second. A soaring bird glides along a continuous spiral inside the core of the thermal and gains height whenever the air is rising faster than the bird's own sink rate.",
+      "Four forces act on the bird: lift, weight, thrust and drag. Drag is the air's resistance to forward motion, like the push you feel running into a strong wind. Lift acts at right angles to the flight path and balances the weight. In a steady turn the bird banks, and the sideways part of its lift supplies the centripetal force that keeps it on a circle.",
+      "Bernoulli's principle says that where a fluid speeds up, its static pressure drops. Air flowing quickly over the curved upper surface of the wing creates a zone of lower pressure than the slower air beneath. That pressure difference is lift. The same lift can be described another way: the wing turns the passing air downward, and the air pushes back up on the wing. Both descriptions are true at once.",
+      "Soaring birds tune their airspeed to the strength of each thermal. Engineers study them to design unmanned aerial vehicles that save energy the same way (Ákos et al., 2010)."
+    ],
+    "terms": [
+      {
+        "term": "Thermal",
+        "meaning": "A rising column of warm air above sun-heated ground."
+      },
+      {
+        "term": "Lift",
+        "meaning": "The upward force on a wing, at right angles to the direction of flight."
+      },
+      {
+        "term": "Drag",
+        "meaning": "The resistance of air to anything moving through it."
+      },
+      {
+        "term": "Sink rate",
+        "meaning": "How fast a gliding bird loses height in still air."
+      },
+      {
+        "term": "Bernoulli's principle",
+        "meaning": "Where a fluid flows faster, its pressure is lower."
+      },
+      {
+        "term": "Centripetal force",
+        "meaning": "The inward force that keeps something moving in a circle."
+      }
+    ]
+  },
+  "connect": {
+    "lead": "Gliders and drones borrow the kite's trick.",
+    "examples": [
+      {
+        "name": "Soaring drones",
+        "text": "Unmanned aerial vehicles that find thermals and circle in them stay up far longer on the same battery (Ákos et al., 2010)."
+      },
+      {
+        "name": "Gliders",
+        "text": "Sailplane pilots read the sky for thermals as kites do, and circle in them to gain height."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "thermal",
+      "question": "What is a thermal?",
+      "choices": [
+        {
+          "id": "gust",
+          "text": "A gust of wind along the ground"
+        },
+        {
+          "id": "column",
+          "text": "A rising column of warm air"
+        },
+        {
+          "id": "cold",
+          "text": "A layer of cold air under the clouds"
+        }
+      ],
+      "answer": "column",
+      "why": "Sun-warmed ground heats the air above it, and warm air rises."
+    },
+    {
+      "id": "sheets",
+      "question": "When you blow between two hanging sheets of paper, they",
+      "choices": [
+        {
+          "id": "apart",
+          "text": "fly apart"
+        },
+        {
+          "id": "still",
+          "text": "stay still"
+        },
+        {
+          "id": "together",
+          "text": "move together"
+        }
+      ],
+      "answer": "together",
+      "why": "Fast air between them has lower pressure than the still air outside."
+    },
+    {
+      "id": "cheap",
+      "question": "Which kind of flight costs a bird the least energy?",
+      "choices": [
+        {
+          "id": "flap",
+          "text": "Flapping"
+        },
+        {
+          "id": "soar",
+          "text": "Soaring in rising air"
+        },
+        {
+          "id": "hover",
+          "text": "Hovering in one place"
+        }
+      ],
+      "answer": "soar",
+      "why": "In a thermal the air does the lifting."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Ákos, Z., Nagy, M., Leven, S., & Vicsek, T. (2010). Thermal soaring flight of birds and unmanned aerial vehicles. Bioinspiration & Biomimetics, 5(4), 045003.",
+      "url": "https://doi.org/10.1088/1748-3182/5/4/045003"
+    }
+  ]
+}

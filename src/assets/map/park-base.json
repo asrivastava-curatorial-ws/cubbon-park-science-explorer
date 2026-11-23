@@ -1,0 +1,88 @@
+{
+  "type": "FeatureCollection",
+  "_note": "PLACEHOLDER SKETCH, drawn by hand from memory and accurate only to a few hundred metres. Run `npm run osm` to replace this file with real OpenStreetMap geometry (paths, boundary, water, named buildings); the script also sets sketch:false in src/content/park.json.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "park", "name": "Cubbon Park" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.5895, 12.98],
+            [77.5935, 12.9812],
+            [77.5975, 12.9803],
+            [77.5998, 12.9763],
+            [77.5972, 12.9742],
+            [77.595, 12.9712],
+            [77.5905, 12.9705],
+            [77.588, 12.9735],
+            [77.5885, 12.9775],
+            [77.5895, 12.98]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road", "name": "Kasturba Road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.6, 12.9765],
+          [77.5974, 12.974],
+          [77.5951, 12.971]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "path" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.5963, 12.9752],
+          [77.5949, 12.9758],
+          [77.5942, 12.9766],
+          [77.5933, 12.9772],
+          [77.5921, 12.9775],
+          [77.5914, 12.9767],
+          [77.5921, 12.9759],
+          [77.5931, 12.9753],
+          [77.5941, 12.9749],
+          [77.5952, 12.975],
+          [77.5963, 12.9752]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "path" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.5905, 12.979],
+          [77.5921, 12.9775],
+          [77.5931, 12.9753],
+          [77.5935, 12.9725]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "path" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.589, 12.9755],
+          [77.5914, 12.9767],
+          [77.5942, 12.9766],
+          [77.598, 12.9785]
+        ]
+      }
+    },
+    { "type": "Feature", "properties": { "kind": "label", "name": "High Court" }, "geometry": { "type": "Point", "coordinates": [77.5926, 12.9782] } },
+    { "type": "Feature", "properties": { "kind": "label", "name": "Central Library" }, "geometry": { "type": "Point", "coordinates": [77.5913, 12.9744] } },
+    { "type": "Feature", "properties": { "kind": "label", "name": "Bandstand" }, "geometry": { "type": "Point", "coordinates": [77.5936, 12.9762] } }
+  ]
+}

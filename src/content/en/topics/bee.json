@@ -1,0 +1,246 @@
+{
+  "id": "bee",
+  "order": 3,
+  "stratum": "canopy",
+  "short": "Carpenter bee",
+  "title": "Wings that change colour",
+  "hook": "Dark wings flash blue, violet and green as the bee turns in the sun.",
+  "principle": "Structural colour: thin-film interference",
+  "subject": {
+    "name": "Slender-scaped carpenter bee",
+    "scientific": "Xylocopa tenuiscapa"
+  },
+  "picture": {
+    "src": "bee.jpg",
+    "alt": "A large black carpenter bee resting on a hand, its wings shining blue, violet and copper",
+    "credit": "Litralson Eluvathingal, Cubbon Park",
+    "focus": "50% 36%"
+  },
+  "spot": {
+    "lookFor": "A very large, glossy black bee, almost like a beetle, with dark wings that flash metallic blue and violet in sunlight.",
+    "where": "Around flowering trees and shrubs, and near dead branches and old wood, where carpenter bees bore their nests.",
+    "when": "Warm, sunny hours when flowers are open.",
+    "tips": [
+      "Watch the wings as the bee turns. The colour shifts with the angle. Paint would not do that.",
+      "It is loud. You will often hear the deep buzz before you see the bee."
+    ],
+    "care": "Watch from a step away, and never try to catch or hold a bee. Females can sting when handled."
+  },
+  "wonder": {
+    "question": "The bee's wing looks blue from one side and violet or green from another. Where does the colour come from?",
+    "choices": [
+      {
+        "id": "pigment",
+        "text": "Blue and violet pigments in the wing"
+      },
+      {
+        "id": "layers",
+        "text": "Very thin layers in the wing reflecting light"
+      },
+      {
+        "id": "pollen",
+        "text": "Pollen dusted over the wing"
+      }
+    ],
+    "answer": "layers",
+    "after": "A pigment looks the same from every side. In Play, change the thickness of a thin layer, tilt it, and watch what the colour does."
+  },
+  "play": {
+    "sim": "wing",
+    "intro": "A thin clear layer reflects light from its top and from its bottom. Change how thick the layer is, and drag across the picture to tilt it. Then compare it with a soap bubble."
+  },
+  "tryIt": [
+    {
+      "id": "bubbles",
+      "title": "Soap bubble colours",
+      "minutes": 5,
+      "materials": [
+        "Soap bubble solution",
+        "A bubble wand",
+        "A bowl",
+        "A lamp or sunlight"
+      ],
+      "steps": [
+        "Mix the soap solution in the bowl.",
+        "Blow bubbles with the wand.",
+        "Look at the colours on the surface of a bubble.",
+        "Move a bubble under the light and watch the colours change as your viewing angle changes."
+      ],
+      "notice": "The colours swirl as the film thins. Just before a bubble pops, look for a patch with no colour at all."
+    },
+    {
+      "id": "polish",
+      "title": "A rainbow film from nail polish",
+      "minutes": 15,
+      "materials": [
+        "A bowl of water",
+        "Clear nail polish",
+        "A piece of paper (colours show best on black)"
+      ],
+      "steps": [
+        "Fill the bowl with water.",
+        "Add one drop of clear nail polish to the water.",
+        "Let it spread into a thin film on the surface.",
+        "Gently lay the paper on the film.",
+        "Lift the paper carefully and let it dry.",
+        "Tilt the dry paper under a light and look at the thin, shiny coating."
+      ],
+      "notice": "The polish is clear, yet the film on the paper shows colours that change as you tilt it.",
+      "safety": [
+        "Use nail polish in fresh air, with an adult. Keep it away from flames."
+      ]
+    },
+    {
+      "id": "hair",
+      "title": "Bands of light from a hair",
+      "minutes": 5,
+      "materials": [
+        "A low-power laser pointer",
+        "A strand of hair",
+        "Tape",
+        "A white wall or sheet of paper"
+      ],
+      "steps": [
+        "Tape the hair across the front of the laser, right where the light comes out.",
+        "In a dim room, point the laser at the white surface.",
+        "Look closely at the spot. The hair has split the beam into a row of bands."
+      ],
+      "notice": "Bright bands are where light waves add up. Dark bands are where they cancel. This adding and cancelling is called interference.",
+      "safety": [
+        "Never point a laser at eyes, people, animals or aircraft. Use only a low-power pointer, with an adult."
+      ]
+    }
+  ],
+  "why": {
+    "short": [
+      "Most colour comes from pigment: a substance that soaks up some colours of light and sends back the rest. A pigment looks the same from every side.",
+      "A soap bubble has no pigment. Its skin is a clear film so thin that light reflecting from the front of the film overlaps with light reflecting from the back. Some colours add up and look bright. Others cancel and vanish.",
+      "Which colour wins depends on how thick the film is and the angle you look from. The carpenter bee's wing carries thin layers that work the same way, so its colour shifts as it moves. Colour made by structure, not pigment, is called structural colour."
+    ],
+    "deep": [
+      "When light meets a thin transparent film, part reflects at the top surface and part enters the film and reflects at the bottom surface. The two reflected waves have travelled slightly different distances, so they interfere. Wavelengths that arrive in step are strengthened; those that arrive out of step cancel.",
+      "Change the film's thickness, or the viewing angle, and a different wavelength is strengthened. That is why a bubble shows swirling, shifting colours, and why the nail-polish film shines on paper.",
+      "A hair in a laser beam shows interference another way. Light bends around both sides of the hair (this bending is called diffraction), the two parts overlap, and alternating light and dark bands appear.",
+      "Many insects use this physics. Butterfly wing scales are made of chitin, and in many species the bottom layer of each scale is only about 100 nanometres thick, thin enough to act as a film (Stavenga, 2023). In carpenter bees the dark wing itself contains thin, melanin-rich layers that reflect light this way, and the colour shifts towards blue as the wing tilts (Stavenga et al., 2023, studying a close relative, Xylocopa latipes)."
+    ],
+    "terms": [
+      {
+        "term": "Pigment",
+        "meaning": "A substance that gets its colour by absorbing some wavelengths of light."
+      },
+      {
+        "term": "Structural colour",
+        "meaning": "Colour made by the shape of a surface at the scale of light waves, with no pigment needed."
+      },
+      {
+        "term": "Interference",
+        "meaning": "Two waves overlapping: in step they add, out of step they cancel."
+      },
+      {
+        "term": "Diffraction",
+        "meaning": "Light bending as it passes an edge or a thin obstacle."
+      },
+      {
+        "term": "Wavelength",
+        "meaning": "The length of one wave of light. It sets the colour: blue is shorter, red is longer."
+      },
+      {
+        "term": "Iridescence",
+        "meaning": "Colour that changes with the angle of view."
+      },
+      {
+        "term": "Nanometre",
+        "meaning": "A millionth of a millimetre."
+      }
+    ]
+  },
+  "connect": {
+    "lead": "Colour made by structure does not bleach in sunlight the way dyes do, and people are learning to make it.",
+    "examples": [
+      {
+        "name": "Lens coatings",
+        "text": "The thin coating on spectacles and camera lenses uses interference to cancel reflections. That is why lenses can look faintly purple or green."
+      },
+      {
+        "name": "Banknotes",
+        "text": "The colour-shifting ink on many banknotes is made of thin-film flakes. Tilt the note and the colour changes, which is very hard to copy."
+      },
+      {
+        "name": "Colour without dye",
+        "text": "Researchers are developing paints and fabrics that get their colour from layer thickness alone."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "angle",
+      "question": "Why does the bee's wing colour change with the angle?",
+      "choices": [
+        {
+          "id": "move",
+          "text": "Pigments move around inside the wing"
+        },
+        {
+          "id": "film",
+          "text": "Thin layers reflect light, and tilting changes which colour is strengthened"
+        },
+        {
+          "id": "wet",
+          "text": "The wing is wet"
+        }
+      ],
+      "answer": "film",
+      "why": "Tilting changes the path the light takes through the layer."
+    },
+    {
+      "id": "cancel",
+      "question": "Two light waves arrive exactly out of step. They",
+      "choices": [
+        {
+          "id": "cancel",
+          "text": "cancel each other"
+        },
+        {
+          "id": "double",
+          "text": "double in brightness"
+        },
+        {
+          "id": "red",
+          "text": "turn red"
+        }
+      ],
+      "answer": "cancel",
+      "why": "A crest meets a trough, and the two add up to nothing."
+    },
+    {
+      "id": "same",
+      "question": "Which of these gets its colour the same way as the bee's wing?",
+      "choices": [
+        {
+          "id": "brick",
+          "text": "A red brick"
+        },
+        {
+          "id": "bubble",
+          "text": "A soap bubble"
+        },
+        {
+          "id": "turmeric",
+          "text": "A turmeric stain"
+        }
+      ],
+      "answer": "bubble",
+      "why": "Both are thin layers; brick and turmeric are pigments."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Stavenga, D. G. (2023). Butterfly blues and greens caused by subtractive colour mixing of carotenoids and bile pigments. Journal of Comparative Physiology A, 210(3), 371–380.",
+      "url": "https://doi.org/10.1007/s00359-023-01656-4"
+    },
+    {
+      "cite": "Stavenga, D. G., Kats, K., & Leertouwer, H. L. (2023). Polarized iridescence of the tropical carpenter bee, Xylocopa latipes. Journal of Comparative Physiology A.",
+      "url": "https://doi.org/10.1007/s00359-022-01592-9"
+    }
+  ]
+}

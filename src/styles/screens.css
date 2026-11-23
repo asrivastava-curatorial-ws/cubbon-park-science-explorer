@@ -1,0 +1,1307 @@
+/* Screen-specific layout. */
+
+/* ================= Explore: the park drawn in section, sky to soil ================= */
+
+.explore__head {
+  display: grid;
+  gap: 0.9rem;
+  padding-top: calc(var(--safe-top) + 1.5rem);
+  padding-bottom: 1.25rem;
+}
+
+.explore__now {
+  color: var(--ink-2);
+  max-width: 30rem;
+}
+
+.explore__now a {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.explore__more {
+  padding-top: 0.75rem;
+  padding-bottom: 2rem;
+}
+
+.explore__more .row + .row {
+  border-top: 1px solid var(--line);
+}
+
+.rows {
+  padding-bottom: 1rem;
+}
+
+.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.stratum {
+  --on: var(--ink);
+  position: relative;
+  isolation: isolate;
+  padding: 1rem calc(var(--s-4) + var(--safe-right)) 2.75rem calc(var(--s-4) + var(--safe-left));
+  color: var(--on);
+}
+
+/* Each band opens with an elevation line, as on a surveyor's section drawing. */
+.stratum__label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+  font-size: var(--t-sm);
+  font-stretch: var(--w-tight);
+}
+
+.stratum__label h2 {
+  font-size: var(--t-md);
+  font-stretch: var(--w-tight);
+  letter-spacing: 0;
+}
+
+.stratum__label::after {
+  content: '';
+  order: 1;
+  flex: 1;
+  border-top: 1.5px dashed currentColor;
+  opacity: 0.45;
+}
+
+.stratum__label span {
+  order: 2;
+}
+
+.specimens {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.specimen__link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.specimen:nth-child(even) .specimen__link {
+  flex-direction: row-reverse;
+}
+
+.specimen__loupe {
+  flex: none;
+  width: 6.75rem;
+  filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.22));
+}
+
+/* The label is cut like a specimen tag: square at the corner nearest its specimen. */
+.specimen__tag {
+  display: grid;
+  gap: 0.2rem;
+  max-width: 15.5rem;
+  padding: 0.7rem 0.85rem 0.75rem;
+  border-radius: 0.2rem 1rem 1rem 1rem;
+  background: var(--paper);
+  box-shadow: var(--lift);
+}
+
+.specimen:nth-child(even) .specimen__tag {
+  border-radius: 1rem 0.2rem 1rem 1rem;
+}
+
+.specimen__name {
+  font-size: var(--t-lg);
+  font-weight: 700;
+  font-stretch: var(--w-display);
+  line-height: 1.1;
+}
+
+.specimen__hook {
+  font-size: var(--t-sm);
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+
+/* --- Sky --- */
+
+.stratum--sky {
+  padding-top: 1.25rem;
+  padding-bottom: 4.5rem;
+  background: linear-gradient(var(--sky-top), var(--sky-low));
+}
+
+.stratum--sky .specimens {
+  margin-top: 6.5rem;
+}
+
+.sky__sun {
+  position: absolute;
+  top: 3.7rem;
+  right: 2.25rem;
+  z-index: -1;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  background: var(--sun);
+  box-shadow: 0 0 0 0.8rem color-mix(in srgb, var(--sun) 24%, transparent);
+}
+
+.sky__bird {
+  position: absolute;
+  z-index: -1;
+  color: var(--ink);
+}
+
+.sky__bird--a {
+  top: 5.1rem;
+  left: 22%;
+  width: 3.4rem;
+}
+
+.sky__bird--b {
+  top: 3.6rem;
+  left: 50%;
+  width: 1.7rem;
+  opacity: 0.55;
+}
+
+.sky__rays {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+  width: 100%;
+  height: 62%;
+  fill: var(--sun);
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+/* --- Canopy --- */
+
+.stratum--canopy {
+  --on: #f1f7f1;
+  background:
+    radial-gradient(circle at 10% 30%, var(--tree-1) 0 4rem, transparent 4.05rem),
+    radial-gradient(circle at 92% 62%, var(--tree-3) 0 5rem, transparent 5.05rem),
+    radial-gradient(circle at 38% 100%, var(--tree-1) 0 3.5rem, transparent 3.55rem),
+    var(--tree-2);
+}
+
+.edge {
+  position: absolute;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 2.2rem;
+  fill: var(--tree-2);
+  pointer-events: none;
+}
+
+.edge--canopy {
+  top: -2.15rem;
+}
+
+.edge--under {
+  top: -1px;
+  transform: scaleY(-1);
+}
+
+/* --- Trunk --- */
+
+.stratum--trunk {
+  padding-top: 3rem;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 5%,
+      var(--bark) 5% 12%,
+      transparent 12% 30%,
+      var(--bark-deep) 30% 31%,
+      transparent 31% 46%,
+      var(--bark-deep) 46% 47%,
+      transparent 47% 60%,
+      var(--bark-deep) 60% 83%,
+      transparent 83% 90%,
+      var(--bark) 90% 95%,
+      transparent 95%
+    ),
+    var(--sky-low);
+}
+
+/* The label crosses the trunks, so it sits on a strip of mist to stay readable. */
+.stratum--trunk .stratum__label {
+  margin-inline: -0.6rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--r-pill);
+  background: color-mix(in srgb, var(--sky-low) 90%, transparent);
+}
+
+/* --- Ground --- */
+
+.stratum--ground {
+  padding-bottom: 3rem;
+  background:
+    linear-gradient(var(--tree-3), var(--tree-3)) 0 0 / 100% 0.45rem no-repeat,
+    var(--grass);
+}
+
+.ground__pond {
+  position: absolute;
+  right: -1.5rem;
+  bottom: 1rem;
+  z-index: -1;
+  width: 78%;
+  height: 8.5rem;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 24% 38%, var(--tree-1) 0 0.9rem, transparent 0.95rem),
+    radial-gradient(circle at 58% 70%, var(--tree-1) 0 1.2rem, transparent 1.25rem),
+    radial-gradient(circle at 80% 30%, var(--tree-1) 0 0.7rem, transparent 0.75rem),
+    var(--pond);
+}
+
+/* --- Soil --- */
+
+.stratum--soil {
+  --on: #fbeee9;
+  padding-bottom: 3.25rem;
+  background:
+    radial-gradient(circle at 14% 46%, var(--soil-deep) 0 0.4rem, transparent 0.45rem),
+    radial-gradient(circle at 78% 26%, var(--soil-deep) 0 0.55rem, transparent 0.6rem),
+    radial-gradient(circle at 60% 88%, var(--soil-deep) 0 0.35rem, transparent 0.4rem),
+    radial-gradient(circle at 32% 80%, var(--soil-deep) 0 0.5rem, transparent 0.55rem),
+    linear-gradient(var(--soil), var(--soil-deep));
+}
+
+/* ================= A discovery ================= */
+
+.hero {
+  position: relative;
+}
+
+.hero__img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  max-height: 46dvh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--leaf);
+}
+
+.hero__img img,
+.hero__img .sketch {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__credit {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.45rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 0.4rem;
+  background: rgb(0 0 0 / 0.5);
+  color: #fff;
+  font-size: var(--t-xs);
+}
+
+.hero__back {
+  position: absolute;
+  top: calc(var(--safe-top) + 0.5rem);
+  left: 0.5rem;
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+}
+
+.hero__text {
+  display: grid;
+  gap: 0.3rem;
+  padding-top: 1.1rem;
+  padding-bottom: 0.9rem;
+}
+
+.hero__subject {
+  color: var(--ink-2);
+}
+
+.hero__principle {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--canopy-text);
+}
+
+.rail {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+  padding: calc(var(--safe-top) * 0) var(--s-4) 0;
+  padding-block: 0.5rem;
+  background: var(--mist);
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: none;
+}
+
+.rail::-webkit-scrollbar {
+  display: none;
+}
+
+.rail__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex: none;
+  min-height: 2.6rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--r-pill);
+  color: var(--ink-2);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  font-stretch: var(--w-tight);
+  white-space: nowrap;
+}
+
+.rail__item--seen {
+  color: var(--ink);
+  box-shadow: inset 0 -2px 0 var(--earth);
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.rail__item--on {
+  background: var(--ink);
+  color: var(--mist);
+  box-shadow: none;
+  border-radius: var(--r-pill);
+}
+
+.stage {
+  padding-top: 1.4rem;
+  padding-bottom: 2.25rem;
+}
+
+.stage h2 {
+  margin-bottom: 0.45rem;
+}
+
+.stage h3 {
+  margin-bottom: 0.4rem;
+}
+
+.stage__next {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.stage__done {
+  font-weight: 600;
+  text-align: center;
+}
+
+.activity + .activity {
+  padding-top: 1.75rem;
+  border-top: 1.5px solid var(--line);
+}
+
+.activity__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.activity__head h2 {
+  margin: 0;
+}
+
+.activity__time {
+  flex: none;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.figure img {
+  width: 100%;
+  border-radius: var(--r-block);
+}
+
+.figure figcaption {
+  margin-top: 0.3rem;
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+}
+
+.steps {
+  display: grid;
+  gap: 0.85rem;
+  counter-reset: step;
+}
+
+.steps li {
+  position: relative;
+  min-height: 1.8rem;
+  padding-left: 2.5rem;
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: -0.05rem;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+  font-size: var(--t-sm);
+  font-weight: 700;
+}
+
+.recap {
+  padding: 0.85rem 1rem;
+  border-radius: var(--r-block);
+  border: 1.5px solid var(--line-strong);
+  background: var(--paper);
+}
+
+.recap h3 {
+  margin-bottom: 0.15rem;
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+.recap--right {
+  border-color: var(--canopy);
+  background: var(--leaf);
+}
+
+.recap--wrong {
+  border-color: var(--sun);
+  background: var(--sun-soft);
+}
+
+.uses {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.uses li {
+  padding-left: 1rem;
+  border-left: 3px solid var(--sun);
+}
+
+.quiz h2 {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 0.8rem;
+  font-size: var(--t-lg);
+  font-stretch: var(--w-text);
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.quiz__n {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--mist);
+  font-size: var(--t-sm);
+}
+
+.quiz__why {
+  margin-top: 0.75rem;
+}
+
+.quiz__result {
+  display: grid;
+  justify-items: start;
+  gap: 0.25rem;
+  padding-top: 1.25rem;
+  border-top: 1.5px solid var(--line);
+}
+
+/* ================= Simulation ================= */
+
+.sim__stage {
+  overflow: hidden;
+  border-radius: var(--r-block);
+  border: 1.5px solid var(--line-strong);
+  background: var(--paper);
+}
+
+.sim__canvas {
+  display: block;
+  width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.sim__status {
+  min-height: 3em;
+  margin-top: 0.6rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.sim__controls {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+.sim__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.ctl--range {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 0 0.75rem;
+}
+
+.ctl--range label {
+  font-weight: 600;
+}
+
+.ctl--range output {
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctl--range input {
+  grid-column: 1 / -1;
+}
+
+.finds {
+  margin-top: 1.5rem;
+  padding-top: 1.1rem;
+  border-top: 1.5px solid var(--line);
+}
+
+.finds__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.finds__head h3 {
+  margin: 0;
+}
+
+.finds__count {
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+.finds__list {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 0.85rem;
+}
+
+.find {
+  display: flex;
+  gap: 0.65rem;
+  color: var(--ink-2);
+  line-height: 1.35;
+}
+
+.find__mark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  border: 1.5px dashed var(--ink-3);
+}
+
+.find--got {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.find--got .find__mark {
+  border: 0;
+  background: var(--wing-sweep, var(--canopy));
+  color: #fff;
+}
+
+.finds__foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.4rem;
+}
+
+.sim__model {
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+}
+
+/* ================= Map ================= */
+
+.mapscreen {
+  position: relative;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  height: 100%;
+}
+
+.map {
+  position: relative;
+  z-index: 0;
+  min-height: 12rem;
+  background: color-mix(in srgb, var(--mist) 88%, var(--ink));
+}
+
+.map.leaflet-container {
+  font: inherit;
+  background: color-mix(in srgb, var(--mist) 88%, var(--ink));
+}
+
+.mf {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.mf--park {
+  fill: var(--leaf);
+  fill-opacity: 1;
+  stroke: var(--canopy);
+  stroke-opacity: 0.45;
+  stroke-width: 2;
+}
+
+.mf--grass {
+  fill: var(--leaf);
+  fill-opacity: 1;
+  stroke: none;
+}
+
+.mf--water {
+  fill: var(--pond-soft);
+  fill-opacity: 1;
+  stroke: var(--pond);
+  stroke-width: 1;
+}
+
+.mf--building {
+  fill: color-mix(in srgb, var(--ink) 16%, var(--mist));
+  fill-opacity: 1;
+  stroke: var(--ink-3);
+  stroke-width: 1;
+}
+
+.mf--road {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 22%, var(--mist));
+  stroke-opacity: 1;
+  stroke-width: 6;
+}
+
+.mf--path {
+  fill: none;
+  stroke: var(--paper);
+  stroke-opacity: 1;
+  stroke-width: 3.5;
+}
+
+.mf--trail {
+  fill: none;
+  stroke: var(--earth);
+  stroke-opacity: 1;
+  stroke-width: 4;
+  stroke-dasharray: 1 9;
+}
+
+.mf--zone {
+  fill: var(--earth);
+  fill-opacity: 0.1;
+  stroke: var(--earth);
+  stroke-opacity: 0.8;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 6;
+}
+
+.mf--halo {
+  fill: var(--pond);
+  fill-opacity: 0.16;
+  stroke: var(--pond);
+  stroke-width: 1;
+}
+
+.mf--other,
+.mf--label {
+  display: none;
+}
+
+.map-label span,
+.map-start span {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.map-label span {
+  color: var(--ink-2);
+  text-shadow:
+    0 0 3px var(--mist),
+    0 0 3px var(--mist),
+    0 0 3px var(--mist);
+}
+
+.map-start span {
+  transform: translate(-50%, -175%);
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--mist);
+  font-weight: 700;
+}
+
+.map-pin {
+  display: grid;
+  place-items: center;
+}
+
+.map-pin span {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 2.5px solid var(--paper);
+  background: var(--earth);
+  color: var(--on-earth);
+  font-size: 0.9rem;
+  font-weight: 800;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+  transition: transform 0.15s var(--ease);
+}
+
+.map-pin--approx span {
+  border: 2.5px dashed var(--earth);
+  background: var(--paper);
+  color: var(--earth);
+}
+
+.map-pin--on span {
+  border: 2.5px solid var(--paper);
+  background: var(--ink);
+  color: var(--mist);
+  transform: scale(1.25);
+}
+
+.map-me {
+  border-radius: 50%;
+  border: 3px solid var(--paper);
+  background: var(--pond);
+  box-shadow: 0 0 0 2px var(--pond);
+}
+
+.map__locate {
+  position: absolute;
+  top: calc(var(--safe-top) + 0.75rem);
+  right: 0.75rem;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--lift);
+}
+
+.map__locate--on {
+  background: var(--pond);
+  color: #fff;
+}
+
+.map__panel {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0.65rem 0 0.6rem;
+  background: var(--mist);
+  border-top: 1px solid var(--line);
+}
+
+.map__msg {
+  padding: 0 1rem;
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+.map__card {
+  display: grid;
+  grid-template-columns: 3.25rem 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 1rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--r-block);
+  border: 1.5px solid var(--line-strong);
+  background: var(--paper);
+}
+
+.map__cardtext {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+  font-size: var(--t-sm);
+  line-height: 1.3;
+}
+
+.map__dist {
+  color: var(--pond);
+  font-weight: 600;
+}
+
+.map__stops {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0.15rem 1rem;
+  scrollbar-width: none;
+}
+
+.map__stops::-webkit-scrollbar {
+  display: none;
+}
+
+.stopchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.6rem;
+  padding: 0 0.85rem 0 0.35rem;
+  border-radius: var(--r-pill);
+  border: 1.5px solid var(--line-strong);
+  background: var(--paper);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  font-stretch: var(--w-tight);
+  white-space: nowrap;
+}
+
+.stopchip__n {
+  display: grid;
+  place-items: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 50%;
+  background: var(--earth);
+  color: var(--on-earth);
+  font-weight: 800;
+}
+
+.stopchip--on {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--mist);
+}
+
+.stopchip--done .stopchip__n {
+  background: var(--wing-sweep, var(--canopy));
+  color: #fff;
+}
+
+.map__fine {
+  padding: 0 1rem;
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+}
+
+/* ================= Journal ================= */
+
+.journal__count {
+  padding-bottom: 0.75rem;
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+.entries {
+  display: grid;
+  gap: 0.75rem;
+  padding-bottom: 6.5rem;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 0.9rem;
+  padding: 0.6rem;
+  border-radius: var(--r-block);
+  border: 1.5px solid var(--line);
+  background: var(--paper);
+  color: inherit;
+  text-decoration: none;
+}
+
+.entry__thumb {
+  display: grid;
+  place-items: center;
+  width: 5rem;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.6rem;
+  background: var(--leaf);
+  color: var(--canopy);
+}
+
+.entry__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.entry__text {
+  display: grid;
+  align-content: start;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.entry__title {
+  font-weight: 700;
+}
+
+.entry__date {
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+}
+
+.entry__note {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: var(--t-sm);
+  line-height: 1.35;
+  color: var(--ink-2);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.fab {
+  position: fixed;
+  right: max(1rem, calc((100vw - var(--frame)) / 2 + 1rem));
+  bottom: calc(var(--tab-h) + var(--safe-bottom) + 1rem);
+  z-index: 8;
+  display: grid;
+  place-items: center;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 50%;
+  background: var(--earth);
+  color: var(--on-earth);
+  box-shadow: 0 8px 18px -8px rgb(0 0 0 / 0.6);
+}
+
+.form {
+  padding-bottom: 2rem;
+}
+
+.photo {
+  display: grid;
+  justify-items: start;
+  gap: 0.4rem;
+}
+
+.photo img {
+  width: 100%;
+  max-height: 22rem;
+  border-radius: var(--r-block);
+  object-fit: cover;
+}
+
+.photo__pick {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.entry-full {
+  padding-bottom: 2rem;
+}
+
+.entry-full__photo {
+  display: block;
+  width: 100%;
+  max-height: 60dvh;
+  object-fit: cover;
+}
+
+.entry-full__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  padding-top: 1rem;
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+.entry-full__loc {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.entry-full__note {
+  font-size: var(--t-lg);
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+/* ================= Passport ================= */
+
+.passport,
+.more {
+  padding-bottom: 2rem;
+}
+
+.passport__sum {
+  font-size: var(--t-2xl);
+  font-weight: 800;
+  font-stretch: var(--w-display);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+}
+
+.partkey {
+  position: relative;
+  width: 13rem;
+  height: 6.5rem;
+  margin: 0.75rem auto 0;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.partkey__ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4.5rem;
+  height: 4.5rem;
+  transform: translate(-50%, -50%);
+}
+
+.partkey__label {
+  position: absolute;
+}
+
+.partkey__label--spot {
+  top: 0.2rem;
+  left: calc(50% + 2.4rem);
+}
+
+.partkey__label--play {
+  bottom: 0.2rem;
+  left: calc(50% + 2.4rem);
+}
+
+.partkey__label--try {
+  bottom: 0.2rem;
+  right: calc(50% + 2.4rem);
+}
+
+.partkey__label--quiz {
+  top: 0.2rem;
+  right: calc(50% + 2.4rem);
+}
+
+.stamps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem 0.75rem;
+}
+
+.stamp {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+
+.stamp__loupe {
+  width: 100%;
+  max-width: 6.5rem;
+}
+
+.stamp__name {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  font-stretch: var(--w-tight);
+  line-height: 1.2;
+}
+
+.badges {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--ink-2);
+}
+
+.badge__seal {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  border: 1.5px dashed var(--ink-3);
+}
+
+.badge--earned {
+  color: var(--ink);
+}
+
+.badge--earned .badge__seal {
+  border: 0;
+  background: var(--wing-sweep, var(--canopy));
+  color: #fff;
+}
+
+.badge__text {
+  display: grid;
+}
+
+.badge__name {
+  font-weight: 700;
+}
+
+.badge__how {
+  font-size: var(--t-sm);
+}
+
+/* ================= More, research ================= */
+
+.code {
+  display: grid;
+  gap: 0.2rem;
+  padding: 1rem;
+  border-radius: var(--r-block);
+  background: var(--leaf);
+}
+
+.code__label {
+  font-size: var(--t-sm);
+  font-weight: 600;
+}
+
+.code__value {
+  font-size: var(--t-2xl);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.14em;
+}
+
+.plan__step {
+  display: grid;
+  grid-template-columns: 1.9rem 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.plan__mark {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink-3);
+}
+
+.plan__step--done .plan__mark {
+  border-color: var(--canopy);
+  background: var(--canopy);
+  color: var(--on-canopy);
+}
+
+.plan__text {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.plan__title {
+  font-weight: 700;
+}
+
+.plan__note,
+.plan__state {
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+.facilitator {
+  padding-top: 1.25rem;
+  border-top: 1.5px dashed var(--line-strong);
+}
+
+.question {
+  font-size: var(--t-xl);
+  font-stretch: var(--w-text);
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.likert legend {
+  line-height: 1.35;
+}
+
+.likert__scale {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.4rem;
+}
+
+.likert__dot {
+  min-height: 3rem;
+  border-radius: var(--r-control);
+  border: 1.5px solid var(--line-strong);
+  background: var(--paper);
+  font-weight: 700;
+}
+
+.likert__dot--on {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--mist);
+}
+
+.likert__ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.3rem;
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+}

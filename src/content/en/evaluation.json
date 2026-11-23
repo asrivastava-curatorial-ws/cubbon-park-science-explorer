@@ -1,0 +1,157 @@
+{
+  "_note": "Instruments for the evaluation toolkit. The knowledge test is asked before and after exploring (same items, shuffled). SUS is the standard System Usability Scale (Brooke, 1996) with 'system' worded as 'app'. The experience items are drafts: adapt them with your mentor before data collection. Changing an item id starts a new column in the exported data.",
+  "minTopicsBeforePost": 3,
+  "knowledge": [
+    {
+      "id": "k-lotus",
+      "topic": "lotus",
+      "question": "Water drops roll off a lotus leaf mainly because the leaf's surface is",
+      "choices": [
+        { "id": "a", "text": "very smooth and oily" },
+        { "id": "b", "text": "covered in microscopic bumps coated with wax" },
+        { "id": "c", "text": "warmer than the water" },
+        { "id": "d", "text": "full of tiny holes that drain the water" }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "k-kite",
+      "topic": "kite",
+      "question": "A kite (the bird) can gain height without flapping by",
+      "choices": [
+        { "id": "a", "text": "flying only into the wind" },
+        { "id": "b", "text": "circling in rising warm air" },
+        { "id": "c", "text": "folding its wings" },
+        { "id": "d", "text": "beating its wings too fast to see" }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "k-bee",
+      "topic": "bee",
+      "question": "The shifting blue and violet on a carpenter bee's wing comes from",
+      "choices": [
+        { "id": "a", "text": "blue pigment in the wing" },
+        { "id": "b", "text": "light reflecting from very thin layers" },
+        { "id": "c", "text": "pollen stuck to the wing" },
+        { "id": "d", "text": "a reflection of the sky" }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "k-mushroom",
+      "topic": "mushroom",
+      "question": "Many fungi launch their spores using",
+      "choices": [
+        { "id": "a", "text": "tiny muscles" },
+        { "id": "b", "text": "the surface tension of water drops" },
+        { "id": "c", "text": "bursts of gas" },
+        { "id": "d", "text": "insects that carry them" }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "k-banyan",
+      "topic": "banyan",
+      "question": "Water reaches the top of a tall tree mainly because",
+      "choices": [
+        { "id": "a", "text": "the roots pump it upward" },
+        { "id": "b", "text": "evaporation from the leaves pulls the water column up" },
+        { "id": "c", "text": "rain soaks down from the leaves" },
+        { "id": "d", "text": "wood absorbs water from the air" }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "k-gecko",
+      "topic": "gecko",
+      "question": "Wall-climbing geckos hold on to smooth surfaces using",
+      "choices": [
+        { "id": "a", "text": "suction cups" },
+        { "id": "b", "text": "a sticky liquid" },
+        { "id": "c", "text": "weak attractions between molecules, across millions of tiny hairs" },
+        { "id": "d", "text": "sharp claws alone" }
+      ],
+      "answer": "c"
+    },
+    {
+      "id": "k-honeycomb",
+      "topic": "honeycomb",
+      "question": "Compared with square or triangular cells holding the same amount, hexagonal cells need",
+      "choices": [
+        { "id": "a", "text": "more wax" },
+        { "id": "b", "text": "the same amount of wax" },
+        { "id": "c", "text": "less wax" },
+        { "id": "d", "text": "no wax at all" }
+      ],
+      "answer": "c"
+    },
+    {
+      "id": "k-earthworm",
+      "topic": "earthworm",
+      "question": "An earthworm moves by",
+      "choices": [
+        { "id": "a", "text": "bending a flexible backbone" },
+        { "id": "b", "text": "squeezing fluid-filled segments with two sets of muscles" },
+        { "id": "c", "text": "rolling its body" },
+        { "id": "d", "text": "walking on tiny legs" }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "k-jackfruit",
+      "topic": "jackfruit",
+      "question": "A jackfruit's spiky, layered skin protects it in a fall because the layers",
+      "choices": [
+        { "id": "a", "text": "bounce like rubber" },
+        { "id": "b", "text": "collapse one after another, absorbing energy" },
+        { "id": "c", "text": "are too hard to dent" },
+        { "id": "d", "text": "slow the fall like a parachute" }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "k-mist",
+      "topic": "mist",
+      "question": "You can see sunbeams in morning mist because",
+      "choices": [
+        { "id": "a", "text": "mist droplets scatter light towards your eyes" },
+        { "id": "b", "text": "light slows down in cold air" },
+        { "id": "c", "text": "the sun is closer in the morning" },
+        { "id": "d", "text": "mist gives off its own light" }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "k-spider",
+      "topic": "spider",
+      "question": "Some tiny spiders become airborne using silk and",
+      "choices": [
+        { "id": "a", "text": "small wings" },
+        { "id": "b", "text": "the electric field in the atmosphere" },
+        { "id": "c", "text": "the Earth's magnetism" },
+        { "id": "d", "text": "a jump from a high branch" }
+      ],
+      "answer": "b"
+    }
+  ],
+  "sus": [
+    { "id": "sus1", "text": "I think that I would like to use this app frequently." },
+    { "id": "sus2", "text": "I found the app unnecessarily complex." },
+    { "id": "sus3", "text": "I thought the app was easy to use." },
+    { "id": "sus4", "text": "I think that I would need the support of a technical person to be able to use this app." },
+    { "id": "sus5", "text": "I found the various functions in this app were well integrated." },
+    { "id": "sus6", "text": "I thought there was too much inconsistency in this app." },
+    { "id": "sus7", "text": "I would imagine that most people would learn to use this app very quickly." },
+    { "id": "sus8", "text": "I found the app very cumbersome to use." },
+    { "id": "sus9", "text": "I felt very confident using the app." },
+    { "id": "sus10", "text": "I needed to learn a lot of things before I could get going with this app." }
+  ],
+  "experience": [
+    { "id": "exp-notice", "text": "The app made me notice things in the park that I would normally walk past." },
+    { "id": "exp-understand", "text": "I understood the science better after trying the simulations." },
+    { "id": "exp-try", "text": "I would like to try at least one of the experiments myself." },
+    { "id": "exp-visit", "text": "The app made me want to visit VITM or its Idea Lab." },
+    { "id": "exp-pace", "text": "I could explore at my own pace and follow what interested me." }
+  ]
+}

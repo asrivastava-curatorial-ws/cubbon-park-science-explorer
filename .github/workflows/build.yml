@@ -1,0 +1,105 @@
+name: Build
+
+# Every push builds and tests the web app, then packages it for Android and iOS.
+# Download the results from the run's "Artifacts" section:
+#   web-build         the installable PWA (dist/)
+#   android-debug-apk an APK you can install on any Android phone for testing
+#   ios-simulator-app an unsigned build for the iOS Simulator
+# Signed store builds are described in docs/BUILD.md.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Web app (type-check, tests, build)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: End-to-end tests in a phone-sized browser
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-build
+          path: dist
+          if-no-files-found: error
+
+  android:
+    name: Android APK
+    needs: web
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - run: npm ci
+      - run: npm run build
+      - run: npx cap sync android
+      - name: Compile the debug APK
+        working-directory: android
+        run: ./gradlew --no-daemon assembleDebug
+      - name: Name the APK after the version
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          mkdir -p dist-native
+          cp android/app/build/outputs/apk/debug/app-debug.apk "dist-native/cubbon-science-$VERSION-debug.apk"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-debug-apk
+          path: dist-native/*.apk
+          if-no-files-found: error
+
+  ios:
+    name: iOS (unsigned simulator build)
+    needs: web
+    runs-on: macos-latest
+    # An iPhone build needs Apple signing, which this repository does not hold.
+    # This job proves the iOS project compiles; it must not block the Android APK.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx cap sync ios
+      - name: Compile for the simulator
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/ios CODE_SIGNING_ALLOWED=NO build
+      - name: Zip the app
+        run: |
+          cd build/ios/Build/Products/Debug-iphonesimulator
+          zip -qr "$GITHUB_WORKSPACE/cubbon-science-ios-simulator.zip" App.app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulator-app
+          path: cubbon-science-ios-simulator.zip
+          if-no-files-found: error

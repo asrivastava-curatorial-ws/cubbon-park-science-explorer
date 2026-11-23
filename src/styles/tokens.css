@@ -1,0 +1,180 @@
+/*
+  Design tokens.
+
+  Palette comes from the park itself: morning mist for the page, banyan shade
+  for ink, canopy green for actions, the red laterite earth for the trail and
+  for "you are here", tabebuia yellow for highlights, pond teal for water and
+  links. The one loud thing, the iridescent "wing" sweep, is reserved for what
+  a visitor has earned (stamps) and is computed from thin-film physics in
+  src/sims/color.ts rather than chosen here.
+
+  Three themes: park (default, light, tuned for sunlight), night, and github
+  (GitHub dark with JetBrains Mono). `data-theme` is set on <html>.
+*/
+
+:root {
+  --font-text: 'Anek Latin Variable', 'Anek Latin', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-name: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+
+  /* Width axis is used on purpose: condensed where space is tight, expanded for display. */
+  --w-tight: 84%;
+  --w-text: 100%;
+  --w-display: 114%;
+
+  --text-scale: 1;
+
+  --t-xs: 0.8125rem;
+  --t-sm: 0.9rem;
+  --t-md: 1rem;
+  --t-lg: 1.1875rem;
+  --t-xl: 1.4375rem;
+  --t-2xl: 1.875rem;
+  --t-3xl: 2.375rem;
+
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+
+  --r-control: 0.75rem;
+  --r-block: 1rem;
+  --r-sheet: 1.5rem;
+  --r-pill: 999px;
+
+  --tab-h: 3.75rem;
+  --frame: 34rem;
+
+  --safe-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --safe-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --safe-left: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+  --safe-right: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+html[data-theme='park'] {
+  color-scheme: light;
+  --mist: #f3f6f1;
+  --paper: #ffffff;
+  --ink: #10261c;
+  --ink-2: #3a4f44;
+  --ink-3: #586b61;
+  --line: #d3dcd2;
+  --line-strong: #a9b8ab;
+  --canopy: #1b6b43;
+  --canopy-deep: #134f31;
+  --canopy-text: #1b6b43;
+  --on-canopy: #ffffff;
+  --leaf: #dcebdc;
+  --earth: #a5311f;
+  --earth-soft: #f4dfd8;
+  --on-earth: #ffffff;
+  --sun: #f0b211;
+  --sun-soft: #fbefc8;
+  --pond: #156f86;
+  --pond-soft: #d6eaee;
+  --danger: #b3261e;
+  --scrim: rgb(16 38 28 / 0.45);
+  --lift: 0 1px 0 var(--line), 0 10px 30px -18px rgb(16 60 36 / 0.45);
+
+  /* The park section on the Explore screen */
+  --sky-top: #cfe3ea;
+  --sky-low: #eaf2ec;
+  --tree-1: #2f7d4f;
+  --tree-2: #1b6b43;
+  --tree-3: #134f31;
+  --bark: #6b4a35;
+  --bark-deep: #4e3525;
+  --grass: #7fb069;
+  --soil: #8e3a26;
+  --soil-deep: #6f2b1c;
+}
+
+html[data-theme='night'] {
+  color-scheme: dark;
+  --mist: #0e1a14;
+  --paper: #16261e;
+  --ink: #e7efe8;
+  --ink-2: #b7c7bb;
+  --ink-3: #8fa196;
+  --line: #2a3b31;
+  --line-strong: #446052;
+  --canopy: #62cc90;
+  --canopy-deep: #7fdaa6;
+  --canopy-text: #62cc90;
+  --on-canopy: #06140c;
+  --leaf: #1d3327;
+  --earth: #f08a72;
+  --earth-soft: #3b2019;
+  --on-earth: #1d0b06;
+  --sun: #f4c543;
+  --sun-soft: #3a3115;
+  --pond: #6cc3d8;
+  --pond-soft: #143038;
+  --danger: #ff8a80;
+  --scrim: rgb(0 0 0 / 0.6);
+  --lift: 0 1px 0 var(--line), 0 10px 30px -18px rgb(0 0 0 / 0.9);
+
+  --sky-top: #0d1b2a;
+  --sky-low: #12241c;
+  --tree-1: #24583a;
+  --tree-2: #1a4530;
+  --tree-3: #123323;
+  --bark: #4a3628;
+  --bark-deep: #33251b;
+  --grass: #3d6b3f;
+  --soil: #5a2618;
+  --soil-deep: #401a10;
+}
+
+html[data-theme='github'] {
+  color-scheme: dark;
+  --font-text: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-name: var(--font-text);
+  --w-tight: 100%;
+  --w-display: 100%;
+  --t-md: 0.94rem;
+  --t-sm: 0.85rem;
+  --t-xs: 0.78rem;
+  --t-lg: 1.08rem;
+  --t-xl: 1.3rem;
+  --t-2xl: 1.6rem;
+  --t-3xl: 1.95rem;
+
+  --mist: #0d1117;
+  --paper: #161b22;
+  --ink: #e6edf3;
+  --ink-2: #b1bac4;
+  --ink-3: #8b949e;
+  --line: #30363d;
+  --line-strong: #484f58;
+  --canopy: #238636;
+  --canopy-deep: #2ea043;
+  --canopy-text: #3fb950;
+  --on-canopy: #ffffff;
+  --leaf: #12261a;
+  --earth: #f78166;
+  --earth-soft: #3d1f18;
+  --on-earth: #0d1117;
+  --sun: #d29922;
+  --sun-soft: #3b2e0b;
+  --pond: #58a6ff;
+  --pond-soft: #132a45;
+  --danger: #f85149;
+  --scrim: rgb(1 4 9 / 0.7);
+  --lift: 0 1px 0 var(--line), 0 10px 30px -18px rgb(1 4 9 / 0.9);
+
+  --sky-top: #0d1117;
+  --sky-low: #111a22;
+  --tree-1: #1f4d2c;
+  --tree-2: #1a3f26;
+  --tree-3: #12301c;
+  --bark: #3d3229;
+  --bark-deep: #2a221c;
+  --grass: #2f5a36;
+  --soil: #4a251b;
+  --soil-deep: #331812;
+}

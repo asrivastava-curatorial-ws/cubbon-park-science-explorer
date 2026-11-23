@@ -1,0 +1,32 @@
+{
+  "source": {
+    "title": "Science in Nature: Research, Experimentation, and Documentation of Science in Cubbon Park",
+    "author": "Christina Shalom R",
+    "detail": "M.Tech Science Communication project, National Council of Science Museums, 2026",
+    "mentor": "Mentor: Smt. Jyoti Mehra, Senior Curator, VITM Bengaluru",
+    "note": "The eleven phenomena, the hands-on experiments and the explanations in this app are adapted from this study and from the Physics in Nature walk it documents. Simulations, predictions and quizzes were written for the app."
+  },
+  "credits": [
+    { "role": "Application design and development", "name": "Abhisht Srivastava" },
+    { "role": "Science research, experiments and documentation", "name": "Christina Shalom R" },
+    { "role": "Experiment development", "name": "Idea Lab team, VITM Bengaluru" },
+    { "role": "Naturalists on the walk", "name": "The Naturalist School (TNS), Bengaluru" }
+  ],
+  "photos": [
+    { "what": "Carpenter bee, two-tailed spider", "who": "Litralson Eluvathingal" },
+    { "what": "Honeycomb sample", "who": "Collected by The Naturalist School" },
+    { "what": "All other photographs", "who": "From the source study, Cubbon Park and VITM" }
+  ],
+  "built": [
+    { "name": "Preact", "licence": "MIT" },
+    { "name": "Capacitor", "licence": "MIT" },
+    { "name": "Leaflet", "licence": "BSD-2-Clause" },
+    { "name": "fflate", "licence": "MIT" },
+    { "name": "Anek Latin typeface, Ek Type", "licence": "SIL OFL 1.1" },
+    { "name": "Source Serif 4 typeface, Adobe", "licence": "SIL OFL 1.1" },
+    { "name": "JetBrains Mono typeface", "licence": "SIL OFL 1.1" }
+  ],
+  "links": {
+    "vitm": "https://www.vismuseum.gov.in"
+  }
+}

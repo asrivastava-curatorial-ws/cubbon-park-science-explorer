@@ -1,0 +1,130 @@
+{
+  "id": "earthworm",
+  "order": 8,
+  "stratum": "soil",
+  "short": "Earthworm",
+  "title": "Moving without bones",
+  "hook": "An earthworm has no skeleton to push against, so it uses water.",
+  "principle": "The hydrostatic skeleton",
+  "subject": { "name": "Earthworm" },
+  "spot": {
+    "lookFor": "Small coiled heaps of fine soil on lawns and paths. These are worm casts, and they mean a worm is working just below.",
+    "where": "Damp, shaded soil, under leaf litter and along the edges of lawns.",
+    "when": "Early morning, and especially after rain, when worms come to the surface.",
+    "tips": [
+      "If you find a worm on a path, watch one stretch of its body: it goes thin and long, then short and fat.",
+      "Look for the wave of thick and thin travelling along it."
+    ],
+    "care": "Watch without picking it up: a worm's skin must stay moist. If it is stranded on a hot path, slide a leaf under it and move it to damp soil."
+  },
+  "wonder": {
+    "question": "You fill a long balloon with water and squeeze it around the middle. What happens to the balloon?",
+    "choices": [
+      { "id": "shorter", "text": "It gets shorter" },
+      { "id": "longer", "text": "It gets longer" },
+      { "id": "same", "text": "It keeps the same shape" }
+    ],
+    "answer": "longer",
+    "after": "In Play the worm is your balloon. Squeeze parts of it and work out how to make it crawl."
+  },
+  "play": {
+    "sim": "worm",
+    "intro": "Each ring of the worm is a little bag of fluid. Press on the worm to squeeze the rings under your finger: they go thin and long. Sweep your finger along it to send a wave and make it crawl."
+  },
+  "tryIt": [
+    {
+      "id": "balloon",
+      "title": "The water-balloon worm",
+      "minutes": 5,
+      "materials": ["A long balloon", "Water"],
+      "steps": [
+        "Fill the balloon with water and tie a knot.",
+        "Lay it flat on a table.",
+        "Before you squeeze, decide: will it get longer or shorter?",
+        "Press down on its middle and watch its length.",
+        "Now push its two ends towards each other and watch its width.",
+        "Press at different points and follow how the water moves inside."
+      ],
+      "notice": "Water cannot be squashed into a smaller space, so it has to go somewhere. Squeeze the middle and the balloon grows longer. Push the ends and it grows fatter.",
+      "safety": ["Balloons are a choking hazard for small children. Clear up any burst pieces."],
+      "picture": {
+        "src": "balloon.jpg",
+        "alt": "A hand pressing down on the middle of a long pink water balloon lying on a table",
+        "credit": "From the source research, VITM Idea Lab"
+      }
+    }
+  ],
+  "why": {
+    "short": [
+      "An earthworm's body is a row of rings, each filled with fluid. Fluid cannot be squashed smaller, so when muscles squeeze a ring it has to change shape.",
+      "Two sets of muscles do the work. Muscles that run around the body squeeze it thin and long, pushing the front end forward. Muscles that run along the body pull it short and fat, dragging the rest up behind.",
+      "Thin, then fat, ring after ring: a wave runs down the worm and it moves, using water where we use bones."
+    ],
+    "deep": [
+      "Earthworms have a fluid-filled body cavity where we have bones. The cavity is not compressible, which helps the worm keep its shape and lets it build pressure inside when its muscles contract. This arrangement is a hydrostatic skeleton.",
+      "To stretch forward, the circular muscles contract and the body becomes thinner and longer. Then the longitudinal muscles contract, the body becomes thicker and shorter, and the rest of the worm is dragged forward.",
+      "Short bristles on each ring grip the soil, so the fat sections anchor the worm while the thin sections reach ahead.",
+      "Muscular stress is transformed into hydrostatic pressure. The worm uses that pressure to stabilise its structure, to generate motion, and to transport nutrients and fluids. The size of the pressure depends on the muscular stress and on how the muscle fibres are arranged (Blickhan & Siebert, 2024)."
+    ],
+    "terms": [
+      { "term": "Hydrostatic skeleton", "meaning": "A body held in shape by fluid under pressure, with no bones." },
+      { "term": "Incompressible", "meaning": "Cannot be squeezed into a smaller volume. Water is very nearly incompressible." },
+      { "term": "Circular muscles", "meaning": "Muscles that ring the body. Tightening them makes a segment thin and long." },
+      { "term": "Longitudinal muscles", "meaning": "Muscles that run along the body. Tightening them makes a segment short and fat." },
+      { "term": "Peristalsis", "meaning": "A wave of squeezing that travels along a tube." }
+    ]
+  },
+  "connect": {
+    "lead": "Soft machines that move like worms can go where rigid ones cannot.",
+    "examples": [
+      { "name": "Soft robots", "text": "Worm-like robots made of soft chambers crawl through pipes and rubble by squeezing and stretching in waves." },
+      { "name": "Hydraulics", "text": "Excavators and car brakes rely on the same fact: liquid cannot be squashed, so a push at one end arrives at the other." },
+      { "name": "Your tongue", "text": "It has no bone either, and changes shape on the same principle." }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "skeleton",
+      "question": "What does an earthworm use in place of a skeleton?",
+      "choices": [
+        { "id": "cartilage", "text": "Hard rings of cartilage" },
+        { "id": "fluid", "text": "Fluid held under pressure by its muscles" },
+        { "id": "air", "text": "Air sacs" }
+      ],
+      "answer": "fluid",
+      "why": "The fluid cannot be compressed, so muscles can push against it."
+    },
+    {
+      "id": "ring",
+      "question": "When the muscles around a ring squeeze, that ring becomes",
+      "choices": [
+        { "id": "thin", "text": "thin and long" },
+        { "id": "fat", "text": "short and fat" },
+        { "id": "hard", "text": "hard like bone" }
+      ],
+      "answer": "thin",
+      "why": "Same volume, smaller width: the only way to go is longer."
+    },
+    {
+      "id": "balloon",
+      "question": "Why does squeezing a water balloon in the middle make it longer?",
+      "choices": [
+        { "id": "rubber", "text": "The rubber stretches by itself" },
+        { "id": "move", "text": "The water cannot be compressed, so it moves towards the ends" },
+        { "id": "expand", "text": "Water expands when it is squeezed" }
+      ],
+      "answer": "move",
+      "why": "The volume stays the same, so the shape has to change."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Hydrostatic skeletons. Anatomy and Physiology, Research Starters. EBSCO.",
+      "url": "https://www.ebsco.com/research-starters/anatomy-and-physiology/hydrostatic-skeletons"
+    },
+    {
+      "cite": "Blickhan, R., & Siebert, T. (2024). Note on hydrostatic skeletons: muscles operating within a pressurized environment. Biology Open, 13(7).",
+      "url": "https://doi.org/10.1242/bio.060318"
+    }
+  ]
+}

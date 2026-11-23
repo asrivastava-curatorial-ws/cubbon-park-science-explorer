@@ -1,0 +1,203 @@
+{
+  "id": "gecko",
+  "order": 6,
+  "stratum": "trunk",
+  "short": "Day gecko",
+  "title": "Grip that switches on and off",
+  "hook": "Geckos walk up smooth walls and let go again in an instant.",
+  "principle": "Van der Waals forces and directional adhesion",
+  "subject": {
+    "name": "Mysore day gecko",
+    "scientific": "Cnemaspis mysoriensis"
+  },
+  "picture": {
+    "src": "gecko.jpg",
+    "alt": "A small mottled gecko, well camouflaged, clinging to rough tree bark",
+    "credit": "From the source research, Cubbon Park",
+    "focus": "42% 55%"
+  },
+  "spot": {
+    "lookFor": "A small, slender gecko patterned like bark, sitting on a tree trunk. It is active by day, unlike the house geckos you see at night.",
+    "where": "Rough-barked trunks. The walk has spotted it at the banyan stop.",
+    "when": "By day, most easily in the cooler hours.",
+    "tips": [
+      "Stand still and scan the bark at eye level. The gecko's pattern hides it until it moves.",
+      "Compare toes with a house gecko's tonight. The day gecko's are slim with claws; the house gecko's end in wide pads."
+    ],
+    "care": "Do not touch or chase it. A frightened gecko can drop its tail, and growing a new one costs it dearly."
+  },
+  "wonder": {
+    "question": "How does a wall-climbing gecko's foot hold on to a smooth surface?",
+    "choices": [
+      {
+        "id": "glue",
+        "text": "A sticky liquid on its skin"
+      },
+      {
+        "id": "suction",
+        "text": "Tiny suction cups"
+      },
+      {
+        "id": "hairs",
+        "text": "Millions of tiny hairs that get close enough for molecules to attract"
+      }
+    ],
+    "answer": "hairs",
+    "after": "In Play, drag a gecko's toe along a wall and watch the hairs. Find out how it holds on, and how it lets go."
+  },
+  "play": {
+    "sim": "gecko",
+    "intro": "This is a toe pad seen from the side, hugely magnified. Drag the toe down the wall to load the hairs. Drag it up to peel. Add weight, and split the hair tips, to see what changes."
+  },
+  "tryIt": [
+    {
+      "id": "comb",
+      "title": "A foam gecko toe",
+      "minutes": 15,
+      "materials": [
+        "A thick foam sheet",
+        "A pencil",
+        "A cutter or scissors"
+      ],
+      "steps": [
+        "Draw a comb on the foam: a straight back with a row of teeth that all slant the same way.",
+        "Cut it out.",
+        "Stand the comb with its teeth on a flat table.",
+        "Slide it along the table in the direction the teeth lean, then back the other way."
+      ],
+      "notice": "In one direction the teeth bend flat and grab the surface. In the other they lift and let go.",
+      "safety": [
+        "Ask an adult to do the cutting."
+      ],
+      "picture": {
+        "src": "comb.jpg",
+        "alt": "A white foam comb with slanted teeth, cut out as a model of gecko toe hairs",
+        "credit": "From the source research"
+      }
+    }
+  ],
+  "why": {
+    "short": [
+      "Wall-climbing geckos use no glue, no liquid and no suction. Their toe pads carry millions of microscopic hairs called setae, and each hair splits into many finer, flattened tips.",
+      "The tips get so close to the wall that molecules in the hair and molecules in the wall attract each other. Each pull, a van der Waals force, is feeble. Millions of them together hold the animal.",
+      "All the hairs lean the same way. Drag the toe that way and they lie down, touch more, and grip hard. Peel the toe the other way and they let go at once, like lifting tape from one corner."
+    ],
+    "deep": [
+      "Van der Waals forces are extremely weak attractions between molecules that act only when two surfaces are extremely close. One microscopic contact provides very little. A gecko's foot makes millions of contacts at once.",
+      "Each seta ends in many spatula-shaped tips. These bend and fit themselves to the surface, so more of them touch it. More touching means more grip.",
+      "The hairs are not upright; they all lean in the same direction. When the gecko presses and slides its foot slightly that way, the hairs fall, the tips flatten, and sideways (shear) force and friction rise. To release, the gecko peels its foot in the other direction and the contact breaks quickly.",
+      "So one structure holds firmly in one direction and releases easily in the other. Engineers who copied it found that tilted micro-pads gripped several times harder in one direction than the other, while flat pads gripped about the same both ways (Kim et al., 2025).",
+      "A note on the gecko in front of you: the Mysore day gecko belongs to a group, Cnemaspis, described as having slim, clawed toes with no wide pads, so watch how it uses claws and rough bark. The wide-padded climbers this science describes include the house geckos on walls at night."
+    ],
+    "terms": [
+      {
+        "term": "Setae",
+        "meaning": "Microscopic hairs on a gecko's toe pad. One hair is a seta."
+      },
+      {
+        "term": "Spatulae",
+        "meaning": "The even finer flattened tips that each seta splits into."
+      },
+      {
+        "term": "Van der Waals force",
+        "meaning": "A very weak attraction between molecules that are extremely close together."
+      },
+      {
+        "term": "Shear",
+        "meaning": "A force along a surface, not straight into it."
+      },
+      {
+        "term": "Directional adhesion",
+        "meaning": "Sticking that is strong one way and weak the other."
+      }
+    ]
+  },
+  "connect": {
+    "lead": "A dry grip that switches on and off is exactly what robots need.",
+    "examples": [
+      {
+        "name": "Gentle grippers",
+        "text": "Soft pads with tilted micro-structures can lift fragile silicon wafers and set them down again with no glue and no suction (Kim et al., 2025)."
+      },
+      {
+        "name": "Dry tape",
+        "text": "Gecko-style tapes stick without adhesive, leave no residue and work again and again."
+      },
+      {
+        "name": "Climbing robots",
+        "text": "Robots with gecko-style feet have climbed sheets of glass."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "hold",
+      "question": "What holds a wall-climbing gecko to a smooth surface?",
+      "choices": [
+        {
+          "id": "suction",
+          "text": "Suction"
+        },
+        {
+          "id": "liquid",
+          "text": "A sticky liquid"
+        },
+        {
+          "id": "vdw",
+          "text": "Weak attractions between molecules, multiplied by millions of hair tips"
+        }
+      ],
+      "answer": "vdw",
+      "why": "Each contact is tiny, but there are millions of them."
+    },
+    {
+      "id": "release",
+      "question": "How does a gecko release its foot?",
+      "choices": [
+        {
+          "id": "dry",
+          "text": "It waits for the grip to dry out"
+        },
+        {
+          "id": "peel",
+          "text": "It peels the toe in the opposite direction"
+        },
+        {
+          "id": "shake",
+          "text": "It shakes its leg"
+        }
+      ],
+      "answer": "peel",
+      "why": "The hairs lean one way; pulling against the lean lifts the tips off."
+    },
+    {
+      "id": "many",
+      "question": "Why do many tiny hair tips grip better than one flat pad?",
+      "choices": [
+        {
+          "id": "heavy",
+          "text": "They are heavier"
+        },
+        {
+          "id": "fit",
+          "text": "They bend to fit the surface, so far more of the foot gets close enough to attract"
+        },
+        {
+          "id": "wet",
+          "text": "They are wet"
+        }
+      ],
+      "answer": "fit",
+      "why": "No surface is truly flat. Small flexible tips reach into its roughness."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Kim, S., Kim, J., Seo, S., & So, H. (2025). Gecko-inspired soft actuators for wafer handling via overcuring-induced anisotropic microstructures in DLP 3D printing. Microsystems & Nanoengineering, 11(1), 68.",
+      "url": "https://doi.org/10.1038/s41378-025-00920-8"
+    },
+    {
+      "cite": "Giri, V. B., Agarwal, I., & Bauer, A. M. (2009). Designation of a neotype for Cnemaspis mysoriensis (Jerdon 1853), with a redescription and notes on its distribution and habitat. Russian Journal of Herpetology, 16(4), 256–264."
+    }
+  ]
+}

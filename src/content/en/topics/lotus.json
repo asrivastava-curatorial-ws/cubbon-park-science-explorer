@@ -1,0 +1,132 @@
+{
+  "id": "lotus",
+  "order": 1,
+  "stratum": "ground",
+  "short": "Lotus leaf",
+  "title": "The leaf that never gets wet",
+  "hook": "Water rolls off a lotus leaf in round beads and takes the dirt with it.",
+  "principle": "The lotus effect: superhydrophobic surfaces",
+  "subject": { "name": "Sacred lotus", "scientific": "Nelumbo nucifera" },
+  "picture": {
+    "src": "lotus.jpg",
+    "alt": "Round lotus and water-lily leaves floating on a pond, one large lotus leaf standing above the water",
+    "credit": "From the source research, VITM lotus pond",
+    "focus": "50% 60%"
+  },
+  "spot": {
+    "lookFor": "Round lotus leaves standing above the water. After rain or a splash, look for silver beads of water sitting on them.",
+    "where": "The lotus pond at VITM, beside the aircraft display. The walk's lotus demonstration happens here.",
+    "when": "Whenever the museum grounds are open. Best just after rain, or early while dew is still on the leaves.",
+    "tips": [
+      "Lotus leaves have no slit and often rise above the water. Water-lily leaves float flat and have a slit.",
+      "Watch a drop move. It tumbles like a ball; it does not slide like a smear."
+    ],
+    "care": "Look and photograph, but leave the leaves on the plant. For the experiment use a fallen leaf, or nasturtium leaves, which do the same trick."
+  },
+  "wonder": {
+    "question": "You let one drop of water fall on a lotus leaf. What does it do?",
+    "choices": [
+      { "id": "spread", "text": "Spreads out into a thin wet patch" },
+      { "id": "soak", "text": "Soaks into the leaf" },
+      { "id": "bead", "text": "Sits up as a round bead and rolls away" }
+    ],
+    "answer": "bead",
+    "after": "Now test it. In Play, build a leaf surface and find out what it takes to make a drop bead up and roll."
+  },
+  "play": {
+    "sim": "lotus",
+    "intro": "Build a leaf surface. Add wax, add tiny bumps, tilt it, and tap to drop water on it. Then sprinkle dust and see which surface cleans itself."
+  },
+  "tryIt": [
+    {
+      "id": "leaves",
+      "title": "Which leaves stay dry?",
+      "minutes": 10,
+      "materials": [
+        "A dropper, or a straw to carry drops",
+        "Tap water",
+        "Filter paper or tissue",
+        "Leaves: a fallen lotus leaf if you have one, plus grass, a salad leaf and nasturtium",
+        "A tile or a piece of glass",
+        "A pinch of fine sand or dust"
+      ],
+      "steps": [
+        "Let single drops of water fall on the filter paper, then on each leaf, then on the tile or glass.",
+        "Compare them. The paper soaks the drop up completely: it is hydrophilic, which means water-loving. On some leaves the drop cannot cling at all.",
+        "Dust the leaves that stayed dry with a little fine sand.",
+        "Put a few drops on the dusty patch, then tilt the leaf so the drops roll away."
+      ],
+      "notice": "Look at the track each rolling drop leaves behind. Is the dust still there?"
+    }
+  ],
+  "why": {
+    "short": [
+      "A lotus leaf looks smooth. Under a microscope it is covered in tiny bumps, and each bump is coated in even tinier crystals of wax.",
+      "A water drop cannot sink between the bumps. It rests on their tips with air trapped underneath, so it touches very little leaf. Water also holds itself together strongly, so the drop pulls into a ball.",
+      "A ball rolls. As it rolls it picks up dust and carries it off. That is why lotus leaves stay clean in a muddy pond."
+    ],
+    "deep": [
+      "Surfaces that resist wetting this strongly are called superhydrophobic. The measure is the contact angle: the angle between the surface and the edge of the drop. Above 150° a surface counts as superhydrophobic, and the lotus leaf is above that. The behaviour is named after it: the lotus effect.",
+      "Two things work together. The first is shape: bumps called papillae, each covered in wax crystals that are smaller still, give a surface that is rough at the micro scale and the nano scale at once. The second is chemistry: the wax has low surface energy, so water is not drawn to it and does not spread.",
+      "In the Cassie–Baxter model, the drop sits on a mixture of solid tips and trapped air. The real area of contact, and with it the adhesion, becomes very small. The drop's shape is then a balance between cohesion inside the water, adhesion to the leaf, and surface tension.",
+      "Because drops roll and do not slide, they collect dirt and contaminants on the way. The leaf cleans itself (Ensikat et al., 2011)."
+    ],
+    "terms": [
+      { "term": "Contact angle", "meaning": "The angle a drop's edge makes with the surface it sits on. Flat puddle: small angle. Round bead: large angle." },
+      { "term": "Hydrophilic", "meaning": "Water-loving. Water spreads on it or soaks in." },
+      { "term": "Superhydrophobic", "meaning": "Extremely water-repelling: contact angle above 150°." },
+      { "term": "Surface tension", "meaning": "The pull that makes the surface of a liquid behave like a stretched skin." },
+      { "term": "Cohesion and adhesion", "meaning": "Cohesion is water clinging to water. Adhesion is water clinging to something else." },
+      { "term": "Papillae", "meaning": "The microscopic bumps on the lotus leaf's surface." }
+    ]
+  },
+  "connect": {
+    "lead": "Copying this surface is one of the best-known cases of biomimicry: borrowing a design from nature.",
+    "examples": [
+      { "name": "Self-cleaning coatings", "text": "Paints, roof tiles and glass coatings with lotus-like roughness let rain wash the dirt away." },
+      { "name": "Water-repellent fabric", "text": "Textiles with a rough, waxy finish shed spills that would otherwise soak in." },
+      { "name": "Your turn", "text": "Could you make a surface that stays dry? VITM's Idea Lab is the place to test one." }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "why-dry",
+      "question": "What makes a lotus leaf so water-repellent?",
+      "choices": [
+        { "id": "smooth", "text": "A smooth, polished surface" },
+        { "id": "bumps", "text": "Tiny bumps coated in wax, with air trapped between them" },
+        { "id": "oil", "text": "Oil that the leaf releases when it rains" }
+      ],
+      "answer": "bumps",
+      "why": "Roughness at two scales plus wax leaves the drop resting on tips and trapped air."
+    },
+    {
+      "id": "angle",
+      "question": "On a superhydrophobic surface, a drop's contact angle is",
+      "choices": [
+        { "id": "small", "text": "less than 30°" },
+        { "id": "ninety", "text": "about 90°" },
+        { "id": "large", "text": "more than 150°" }
+      ],
+      "answer": "large",
+      "why": "Above 150° the drop is almost a perfect ball."
+    },
+    {
+      "id": "clean",
+      "question": "Why does a lotus leaf stay clean?",
+      "choices": [
+        { "id": "nostick", "text": "Dust cannot land on wax" },
+        { "id": "roll", "text": "Rolling drops pick up the dust and carry it off" },
+        { "id": "shake", "text": "The leaf shakes the dust off" }
+      ],
+      "answer": "roll",
+      "why": "A rolling drop gathers dirt; a sliding one mostly leaves it behind."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Ensikat, H. J., Ditsche-Kuru, P., Neinhuis, C., & Barthlott, W. (2011). Superhydrophobicity in perfection: the outstanding properties of the lotus leaf. Beilstein Journal of Nanotechnology, 2, 152–161.",
+      "url": "https://doi.org/10.3762/bjnano.2.19"
+    }
+  ]
+}

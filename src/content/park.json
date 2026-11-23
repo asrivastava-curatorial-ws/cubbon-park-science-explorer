@@ -1,0 +1,114 @@
+{
+  "_note": "Trail stops for the map. Every position below is a PLACEHOLDER (verified: false) laid out as a plausible loop from VITM. Walk the real route with the curator tool (More > About and credits > Curator tools), export, and paste the recorded lat/lon here with verified: true. Unverified stops are drawn as wide dashed 'look around here' circles, never as exact pins.",
+  "sketch": true,
+  "center": [
+    12.9762,
+    77.5938
+  ],
+  "bounds": [
+    [
+      12.9698,
+      77.5868
+    ],
+    [
+      12.9826,
+      77.6008
+    ]
+  ],
+  "start": {
+    "name": "VITM",
+    "lat": 12.9752,
+    "lon": 77.5963,
+    "note": "The walk starts at the museum with an introduction and the first demonstrations, and ends here at the Idea Lab."
+  },
+  "spots": [
+    {
+      "topic": "lotus",
+      "lat": 12.9752,
+      "lon": 77.5963,
+      "radius": 30,
+      "verified": false,
+      "hint": "The lotus pond in the museum grounds, beside the aircraft."
+    },
+    {
+      "topic": "kite",
+      "lat": 12.9758,
+      "lon": 77.5949,
+      "radius": 80,
+      "verified": false,
+      "hint": "Any open lawn with a wide view of the sky."
+    },
+    {
+      "topic": "bee",
+      "lat": 12.9766,
+      "lon": 77.5942,
+      "radius": 60,
+      "verified": false,
+      "hint": "Flowering trees and old dead branches."
+    },
+    {
+      "topic": "mushroom",
+      "lat": 12.9772,
+      "lon": 77.5933,
+      "radius": 60,
+      "verified": false,
+      "hint": "Old trunks, stumps and fallen wood."
+    },
+    {
+      "topic": "banyan",
+      "lat": 12.9775,
+      "lon": 77.5922,
+      "radius": 40,
+      "verified": false,
+      "hint": "A big banyan with hanging roots."
+    },
+    {
+      "topic": "gecko",
+      "lat": 12.9774,
+      "lon": 77.5919,
+      "radius": 40,
+      "verified": false,
+      "hint": "Rough bark at eye level, starting with the banyan."
+    },
+    {
+      "topic": "honeycomb",
+      "lat": 12.9767,
+      "lon": 77.5914,
+      "radius": 70,
+      "verified": false,
+      "hint": "High branches of the tallest trees."
+    },
+    {
+      "topic": "earthworm",
+      "lat": 12.9759,
+      "lon": 77.5921,
+      "radius": 60,
+      "verified": false,
+      "hint": "Damp lawn edges and leaf litter."
+    },
+    {
+      "topic": "jackfruit",
+      "lat": 12.9753,
+      "lon": 77.5931,
+      "radius": 60,
+      "verified": false,
+      "hint": "Jackfruit trees: look on the trunk."
+    },
+    {
+      "topic": "mist",
+      "lat": 12.9749,
+      "lon": 77.5941,
+      "radius": 70,
+      "verified": false,
+      "hint": "A tree-lined avenue, early, facing the sun."
+    },
+    {
+      "topic": "spider",
+      "lat": 12.975,
+      "lon": 77.5952,
+      "radius": 50,
+      "verified": false,
+      "hint": "Pale, patchy trunks at eye level."
+    }
+  ]
+}

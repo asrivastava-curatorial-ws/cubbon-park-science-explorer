@@ -1,0 +1,129 @@
+{
+  "id": "mushroom",
+  "order": 4,
+  "stratum": "trunk",
+  "short": "Bracket fungus",
+  "title": "Spores fired by a water drop",
+  "hook": "A fungus has no muscles, yet it shoots its spores into the air.",
+  "principle": "Surface tension and ballistospory",
+  "subject": { "name": "Bracket fungus (polypore)" },
+  "picture": {
+    "src": "fungus.jpg",
+    "alt": "A shelf-like bracket fungus growing out of the bark of a tree trunk",
+    "credit": "From the source research, Cubbon Park",
+    "focus": "50% 62%"
+  },
+  "spot": {
+    "lookFor": "Hard, shelf-like brackets growing out of a trunk or a fallen log. Look underneath: the lower surface is covered in tiny pores.",
+    "where": "On older trunks, stumps and dead wood throughout the park.",
+    "when": "Brackets can be seen all year. Soft mushrooms on the ground appear mostly during and after the rains.",
+    "tips": [
+      "Use your phone camera as a magnifier on the underside to see the pores.",
+      "Spores leave from inside those pores, far too small to see one by one."
+    ],
+    "care": "Do not touch or break fungi off the tree, and never taste one."
+  },
+  "wonder": {
+    "question": "A spore sits on the wall of a narrow pore. A tiny drop of water grows at its base and suddenly merges with the wet film on the spore. What happens to the spore?",
+    "choices": [
+      { "id": "stuck", "text": "The water glues it in place" },
+      { "id": "fling", "text": "It is flung off the wall" },
+      { "id": "nothing", "text": "Nothing: a drop that small has no effect" }
+    ],
+    "answer": "fling",
+    "after": "In Play, grow the drop yourself and launch spores. Getting one out of the pore is harder than it sounds."
+  },
+  "play": {
+    "sim": "spore",
+    "intro": "You are looking inside one pore of the bracket, hugely magnified. Press and hold to grow a water drop at the base of the spore, then let go. Too small and it never clears the wall. Too big and it hits the far side."
+  },
+  "tryIt": [
+    {
+      "id": "frame",
+      "title": "The soap-film frame",
+      "minutes": 10,
+      "materials": ["Two thin sticks", "Two pieces of thread", "Soap solution", "A flat box or plate"],
+      "steps": [
+        "Lay the two sticks parallel, about 10 centimetres apart.",
+        "Lay the two threads across them, about 5 centimetres apart, and knot each thread to each stick. You now have a frame with two stiff sides and two loose sides.",
+        "Pour some soap solution into the box or plate.",
+        "Before you dip, decide: what will the loose threads do when a film fills the frame?",
+        "Dip the whole frame, then lift it out.",
+        "Look at the threads. Then pop the film and look again."
+      ],
+      "notice": "The film pulls the threads into inward curves. Pop it and they fall back. Nothing pushed them; the film itself was pulling.",
+      "picture": {
+        "src": "frame.jpg",
+        "alt": "A soap film stretched between two sticks, pulling two white threads into inward curves",
+        "credit": "From the source research"
+      }
+    }
+  ],
+  "why": {
+    "short": [
+      "The surface of water behaves like a stretched skin. This is surface tension, and it always pulls a film or a drop towards the smallest surface it can have. That is why the soap film drags the threads inward.",
+      "Many fungi use this pull as a catapult. A tiny drop of water forms at the base of a spore. When it touches the thin film of water on the spore, the two merge in an instant. The merged water snaps into a new shape, and that sudden movement flings the spore away.",
+      "The shot is very short, just enough to clear the wall. Then the spore falls out of the bracket and the air carries it off."
+    ],
+    "deep": [
+      "This way of launching spores is called ballistospory. The energy comes from surface tension: when two drops merge, their total surface area shrinks, and the surface energy released is turned into motion (Money, 2015).",
+      "No muscle and no outside push is involved. In the soap-film frame, the film stores the same kind of energy and uses it to pull the threads. In the fungus, microscopic drops release it all at once.",
+      "The launching drop condenses out of moist air, so the catapult only works when it is humid."
+    ],
+    "terms": [
+      { "term": "Surface tension", "meaning": "The pull that makes the surface of a liquid behave like a stretched skin." },
+      { "term": "Spore", "meaning": "A microscopic cell that can grow into a new fungus, a little like a seed." },
+      { "term": "Ballistospory", "meaning": "Launching a spore with the energy of a merging water drop." },
+      { "term": "Surface energy", "meaning": "The energy stored in a liquid's surface. Less surface means energy is released." },
+      { "term": "Polypore", "meaning": "A fungus that releases its spores from tubes ending in pores on its underside." }
+    ]
+  },
+  "connect": {
+    "lead": "Small things live in a world ruled by surface tension, and engineers are borrowing its tricks.",
+    "examples": [
+      { "name": "Jumping droplets", "text": "On some water-repellent surfaces, merging droplets release enough energy to leap off, carrying heat and dirt with them. Engineers are testing this for cooling and self-cleaning." },
+      { "name": "Pumps without pumps", "text": "Lab-on-a-chip devices move tiny drops of liquid through channels using surface tension alone." }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "threads",
+      "question": "What pulls the threads of the soap-film frame inward?",
+      "choices": [
+        { "id": "air", "text": "Air pressure" },
+        { "id": "tension", "text": "The surface tension of the film" },
+        { "id": "weight", "text": "The weight of the soap" }
+      ],
+      "answer": "tension",
+      "why": "A film always pulls towards the smallest area it can have."
+    },
+    {
+      "id": "energy",
+      "question": "Where does the energy to launch a spore come from?",
+      "choices": [
+        { "id": "muscle", "text": "Muscles in the fungus" },
+        { "id": "wind", "text": "Wind" },
+        { "id": "merge", "text": "Surface energy released when two water drops merge" }
+      ],
+      "answer": "merge",
+      "why": "Merged drops have less surface, and the spare energy becomes motion."
+    },
+    {
+      "id": "after",
+      "question": "After launch, the spore",
+      "choices": [
+        { "id": "far", "text": "flies for metres like a bullet" },
+        { "id": "short", "text": "travels a tiny distance, then falls and drifts on the air" },
+        { "id": "swim", "text": "swims away through water" }
+      ],
+      "answer": "short",
+      "why": "The launch only has to clear the pore wall. Air does the rest."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Money, N. P. (2015). Spore production, discharge, and dispersal. In The Fungi (pp. 67–97). Elsevier.",
+      "url": "https://doi.org/10.1016/b978-0-12-382034-1.00003-7"
+    }
+  ]
+}

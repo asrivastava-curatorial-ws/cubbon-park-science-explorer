@@ -1,0 +1,199 @@
+{
+  "id": "spider",
+  "order": 11,
+  "stratum": "trunk",
+  "short": "Two-tailed spider",
+  "title": "Spiders that fly on electricity",
+  "hook": "Small spiders take off on threads of silk, lifted partly by the electric field of the sky.",
+  "principle": "Electrostatic force and spider ballooning",
+  "subject": {
+    "name": "Two-tailed spider",
+    "scientific": "Hersilia"
+  },
+  "picture": {
+    "src": "spider.jpg",
+    "alt": "Pale tree bark with a flat, perfectly camouflaged two-tailed spider resting on it",
+    "credit": "Litralson Eluvathingal, Cubbon Park",
+    "focus": "50% 42%"
+  },
+  "spot": {
+    "lookFor": "A flat, bark-coloured spider pressed against a trunk with its legs spread wide and two long 'tails' at the back. The tails are spinnerets, the organs that release silk.",
+    "where": "Tree trunks with pale or patchy bark, usually at about eye level.",
+    "when": "Any time of day. It sits still for hours and relies on camouflage.",
+    "tips": [
+      "Look for the outline of the legs: a neat ring of eight on the bark.",
+      "Scan one tree slowly. That works better than glancing at many."
+    ],
+    "care": "Look without touching. It is not dangerous to people, and it will bolt if disturbed."
+  },
+  "wonder": {
+    "question": "A spider has no wings. Could electricity alone lift a tiny spider into the air?",
+    "choices": [
+      {
+        "id": "no",
+        "text": "No. Only wind could lift it"
+      },
+      {
+        "id": "yes",
+        "text": "Yes. Charged silk can be pushed upward by the electric field in the air"
+      },
+      {
+        "id": "lightning",
+        "text": "Only if lightning strikes nearby"
+      }
+    ],
+    "answer": "yes",
+    "after": "In Play, set the electric field, let out some silk and see whether your spider takes off. Then try it with no breeze at all."
+  },
+  "play": {
+    "sim": "spider",
+    "intro": "A tiny spider stands on tiptoe and lets out silk. The silk carries electric charge, and so does the ground. Change the field in the air and the number of threads, and find out what it takes to lift off."
+  },
+  "tryIt": [
+    {
+      "id": "balloon",
+      "title": "The balloon and the paper bits",
+      "minutes": 5,
+      "materials": [
+        "A balloon",
+        "Tissue paper",
+        "A woollen cloth"
+      ],
+      "steps": [
+        "Blow up the balloon and tie it.",
+        "Tear the tissue into tiny pieces and scatter them on a table.",
+        "Rub the balloon hard with the woollen cloth for 20 to 30 seconds.",
+        "Before you try, decide: what will the paper do when the balloon comes near?",
+        "Hold the balloon just above the pieces, leaving a small gap."
+      ],
+      "notice": "The pieces jump up and stick to the balloon without being touched. An electric force moved them. This works best in dry weather.",
+      "safety": [
+        "Balloons are a choking hazard for small children."
+      ]
+    }
+  ],
+  "why": {
+    "short": [
+      "Rubbing the balloon with wool gives it an electric charge. A charged object pulls on light things nearby, which is why the paper jumps. Electric forces can move objects without touching them.",
+      "The air itself carries an electric field, between the ground and the sky. When a small spider releases fine silk threads, the silk picks up charge. The ground and plants carry the same kind of charge, and like charges push each other apart, so the silk is pushed upward.",
+      "With enough threads and a strong enough field, that push can beat the weight of a very small spider, and it lifts off. This is called ballooning. A light breeze helps it along."
+    ],
+    "deep": [
+      "Some spiders release very fine silk threads into the air, and the silk can pick up negative electric charge. Like charges repel, so the silk is pushed away from the negatively charged surface the spider stands on and feels an upward force in the Earth's atmospheric electric field (AskNature).",
+      "Light winds assist the movement, but experiments have shown that an electric field alone can be enough to lift small spiders (Morley & Robert, 2018).",
+      "So the charged balloon and the spider's silk are two versions of one idea: electrical forces moving something light with no contact and no wings.",
+      "Ballooning is for the very small. Most ballooners are spiderlings, or spiders only a few millimetres long. A full-grown two-tailed spider is much bigger and heavier than that. Treat the one on the trunk as the park resident that introduces its small, airborne relatives."
+    ],
+    "terms": [
+      {
+        "term": "Electric charge",
+        "meaning": "A property of matter that comes in two kinds, positive and negative. Like charges repel; unlike charges attract."
+      },
+      {
+        "term": "Electrostatic force",
+        "meaning": "The push or pull between charged objects."
+      },
+      {
+        "term": "Electric field",
+        "meaning": "The region around charges in which another charge feels a force."
+      },
+      {
+        "term": "Spinnerets",
+        "meaning": "The organs at a spider's rear that release silk."
+      },
+      {
+        "term": "Ballooning",
+        "meaning": "Travelling through the air on released silk threads."
+      }
+    ]
+  },
+  "connect": {
+    "lead": "Moving small things with electric fields, and no moving parts, is everyday technology.",
+    "examples": [
+      {
+        "name": "Photocopiers and laser printers",
+        "text": "Charged toner powder is pulled onto charged areas of a drum, and from there onto paper."
+      },
+      {
+        "name": "Cleaning smoke",
+        "text": "Electrostatic filters charge the dust and soot in chimney gases and pull them out of the air."
+      },
+      {
+        "name": "Spray painting",
+        "text": "Car bodies are painted with charged droplets that are drawn evenly onto the metal."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "paper",
+      "question": "Why do paper bits jump to a rubbed balloon?",
+      "choices": [
+        {
+          "id": "sticky",
+          "text": "The balloon is sticky"
+        },
+        {
+          "id": "charge",
+          "text": "The balloon is charged, and an electric force pulls the paper"
+        },
+        {
+          "id": "suck",
+          "text": "The balloon sucks in air"
+        }
+      ],
+      "answer": "charge",
+      "why": "Rubbing moves charge onto the balloon; charge pulls on light objects nearby."
+    },
+    {
+      "id": "silk",
+      "question": "What pushes a ballooning spider's silk upward?",
+      "choices": [
+        {
+          "id": "breath",
+          "text": "Warm breath from the spider"
+        },
+        {
+          "id": "repel",
+          "text": "Repulsion between like charges on the silk and on the ground"
+        },
+        {
+          "id": "lighter",
+          "text": "Silk is lighter than air"
+        }
+      ],
+      "answer": "repel",
+      "why": "Silk and ground carry the same kind of charge, so they push apart."
+    },
+    {
+      "id": "who",
+      "question": "Which spiders balloon?",
+      "choices": [
+        {
+          "id": "big",
+          "text": "Only the largest ones"
+        },
+        {
+          "id": "small",
+          "text": "Mostly spiderlings and very small spiders"
+        },
+        {
+          "id": "winged",
+          "text": "Only spiders with wings"
+        }
+      ],
+      "answer": "small",
+      "why": "The lift is tiny, so only very light spiders can use it."
+    }
+  ],
+  "sources": [
+    {
+      "cite": "Spiders fly riding electric currents. Biological Strategy. AskNature.",
+      "url": "https://asknature.org/strategy/spiders-surf-on-electric-fields/"
+    },
+    {
+      "cite": "Morley, E. L., & Robert, D. (2018). Electric fields elicit ballooning in spiders. Current Biology, 28(14), 2324–2330.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6065530"
+    }
+  ]
+}
