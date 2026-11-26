@@ -38,8 +38,9 @@ interface Stage {
 
 /**
  * Each packing is a series of stages that crush one after another.
- * Layered (box A): cones first (force rises gently as each cone widens),
- * then tubes buckling at a steady force, then the soft inner pad.
+ * Layered (box A) follows the order measured in the jackfruit by Lazarus et al. (2023):
+ * the tubes deform first, at a steady force; then the cones, where the force rises
+ * as each cone widens; and last the pad between them.
  * Random (box B): the same material is badly used, so it starts with a
  * sharp peak and offers less than half the crush distance.
  */
@@ -50,9 +51,9 @@ const STAGES: Record<Packing, Stage[]> = {
     { stroke: 0.029, from: 40, to: 40 },
   ],
   layers: [
-    { stroke: 0.02, from: 0, to: 40 },
-    { stroke: 0.03, from: 44, to: 44 },
-    { stroke: 0.02, from: 44, to: 52 },
+    { stroke: 0.03, from: 30, to: 30 }, // tubes
+    { stroke: 0.02, from: 36, to: 44 }, // cones
+    { stroke: 0.02, from: 44, to: 52 }, // pad
   ],
 };
 
@@ -232,14 +233,14 @@ export const jackfruit: SimDef = {
         if (packing === 'layers') {
           for (let k = 0; k < 6; k++) {
             const x = ix + 4 + (k * (inner - 8)) / 5;
-            const coneH = ih * 0.2 * (1 - clamp(squash * 3, 0, 1) * 0.8);
+            const coneH = ih * 0.2 * (1 - clamp(squash * 3 - 1, 0, 1) * 0.8); // cones flatten second
             ctx.beginPath(); // outward-pointing cones along the bottom
             ctx.moveTo(x - 4, iy + ih - 1 - coneH);
             ctx.lineTo(x + 4, iy + ih - 1 - coneH);
             ctx.lineTo(x, iy + ih - 1);
             ctx.closePath();
             ctx.fill();
-            const tubeH = ih * 0.2 * (1 - clamp(squash * 3 - 1, 0, 1) * 0.75);
+            const tubeH = ih * 0.2 * (1 - clamp(squash * 3, 0, 1) * 0.75); // tubes shorten first
             ctx.strokeRect(x - 3, iy + ih - coneH - tubeH - 2, 6, tubeH);
           }
         } else if (packing === 'random') {

@@ -76,12 +76,12 @@
   "why": {
     "short": [
       "A jackfruit can weigh as much as 35 kilograms, and some hang many metres above the ground. When one falls, it hits hard.",
-      "Its skin is built in layers: cone-shaped thorns on the outside, a layer of hollow tubes, and a softer layer within. On impact the layers do not all give way together. They collapse one after another.",
+      "Its skin is built in layers: cone-shaped thorns on the outside, hollow tubes inside, and a softer layer between the two. On impact the layers do not all give way together. They collapse one after another.",
       "Each collapsing layer uses up some of the energy of the fall, so less of it reaches the middle. How the material is arranged matters as much as how much there is."
     ],
     "deep": [
-      "The jackfruit's protection is a multi-layered structure: a spiky outermost layer, a layer of hollow tubes, and a soft layer. Together they absorb a large amount of energy on impact. Box A in the experiment is built on this principle.",
-      "The failure is progressive. Under compression the layers fail in turn, not all at once, which is the best way to protect a whole object.",
+      "The jackfruit's protection is a multi-layered structure: a spiky outermost layer, a layer of hollow tubes, and a soft layer between them. Together they absorb a large amount of energy on impact. Box A in the experiment is built on this principle.",
+      "The failure is progressive. Under compression the layers fail in turn, not all at once: the hollow tubes deform first, then the thorny exterior, and last the layer between them (Lazarus et al., 2023). A structure that fails in stages protects the whole object better than one that fails at once.",
       "The spikes do more than cushion. They divert damage sideways: cracks are directed down between the spines. Their cellular structure lets them be compressed a long way without failing, and because each spine is a cone, the area carrying the load grows as it is crushed.",
       "The idea carries over to artificial structures. 3D-printed designs based on the jackfruit performed much better than plain prints of the same mass (Lazarus et al., 2023). Good design of a material, not simply a lot of material in one place, does the protecting."
     ],

@@ -110,7 +110,11 @@ Bump `versionCode` (an integer, +1 for every upload) and `versionName` in
 | --- | --- | --- |
 | Location (fine and coarse) | Your dot on the map; optional place on a journal entry | Only when you tap "Show where I am" or "Add where I am" |
 | Internet | Required by the WebView. The app makes no network requests | Never used |
+| Network state | Added by the location library to check connectivity; granted automatically, no prompt | |
 | Camera | Not requested. "Take a photo" opens the phone's own camera app | |
+
+No hardware is required: location and camera are declared optional, so the
+app installs on tablets and phones without GPS or a camera.
 
 App data is excluded from cloud backup and device transfer
 (`allowBackup="false"`, `data_extraction_rules.xml`), so the promise "nothing

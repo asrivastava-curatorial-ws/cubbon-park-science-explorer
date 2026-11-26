@@ -54,7 +54,7 @@ These three matter most. Each changes a claim a visitor could repeat.
 | Where | Study | App |
 | --- | --- | --- |
 | 3.2.9.3 Jackfruit | "…protect the **eggs** better." | The experiment uses tomatoes throughout. |
-| 3.2.9.3 Jackfruit | "The middle layer is compressed last, and then the spiky outer layer and hollow layer." The order is unclear. | "The layers fail in turn, not all at once." The app does not commit to an order; the simulation crushes cones, then tubes, then the soft pad. **Confirm the order against Lazarus et al. (2023).** |
+| 3.2.9.3 Jackfruit | "The middle layer is compressed last, and then the spiky outer layer and hollow layer." The order is unclear. | The order reported in the abstract of Lazarus et al. (2023): the tubes deform first, then the thorny exterior, and last the layer between them. The text and the simulation both follow it. |
 | 3.2.3.2.2 Nail polish | Lists black paper under materials, then says to lay *white* paper on the film. | "A piece of paper (colours show best on black)." |
 | 3.2.3.2.3 Hair and laser | "This would break the light beam… This is called as interference." | Light bends around both sides of the hair (diffraction), the two parts overlap, and bright and dark bands appear (interference). |
 | 3.2.10 Title | "Evaporation of the morning dew" | "Seeing a beam of light". The section is about scattering by mist; evaporation is why the beams fade. |
@@ -105,7 +105,7 @@ exact numbers." The models, so an examiner can judge them:
 | Gecko toe | Grip grows with the fraction of hairs engaged, and with the square root of the number of tips per hair (contact splitting: Arzt, Gorb & Spolenak, 2003) | The scale that turns this into "times body weight" |
 | Honeycomb | Exact geometry: wall per unit-area cell is 1.861 (hexagon), 2.000 (square), 2.280 (triangle), 3.545 (circle, walls not shared) | Nothing |
 | Earthworm | Each ring keeps its volume, so width falls as 1/√length; the fattest ring anchors | Ring count, squeeze speed, the 6 cm distance to the leaf |
-| Jackfruit box | Energy balance: drop energy m·g·h is spent crushing stages in turn; peak force decides the tomato's fate | **All numbers**: stage forces and strokes, the 60 N bruise and 140 N burst thresholds. They were chosen so that the layered box protects at 1 m and the random box does not, which is the study's prediction, not a measured result |
+| Jackfruit box | Energy balance: drop energy m·g·h is spent crushing three stages in turn (tubes, cones, pad); peak force decides the tomato's fate | **All numbers**: stage forces and strokes, the 60 N bruise and 140 N burst thresholds. They were chosen so that the layered box protects at 1 m and the random box does not, which is the study's prediction, not a measured result |
 | Tyndall beaker | Beer–Lambert attenuation: scattered light is lost from the beam | The scattering strength of one "drop of soap" |
 | Spider | Lift proportional to number of threads × field strength | The scale: about 20 threads lift off near 2.5 kV/m. The fair-weather field is roughly 0.1 kV/m; fields of kilovolts per metre occur near pointed objects and under charged clouds (Morley & Robert, 2018) |
 
